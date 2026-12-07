@@ -8,7 +8,7 @@ export function Faq({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
 
   return (
-    <section id="faq" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
+    <section id="faq" className="relative scroll-mt-24 bg-[#fff7ed] py-20 sm:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
           <p className="font-mono text-xs tracking-[0.2em] text-[#f97316] uppercase">
@@ -26,9 +26,9 @@ export function Faq({ lang }: { lang: Lang }) {
         </div>
 
         <Reveal>
-          <Accordion className="rounded-10 border border-[#e2e8f0]/10 bg-white/60 px-5 sm:px-6">
+          <Accordion className="rounded-10 border border-[#e2e8f0] bg-white px-5 sm:px-6">
             {t.faq.items.map((f, i) => (
-              <AccordionItem key={i} value={`item-${i}`} className="!border-[#e2e8f0]/10">
+              <AccordionItem key={i} value={`item-${i}`} className="!border-[#e2e8f0]">
                 <AccordionTrigger className="py-5 text-[15px] text-[#0f172a] hover:no-underline">
                   <span className="flex items-start gap-3 text-left">
                     <span className="mt-0.5 font-mono text-xs text-[#f97316]">

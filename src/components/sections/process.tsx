@@ -9,7 +9,7 @@ export function Process({ lang }: { lang: Lang }) {
   const reduce = useReducedMotion();
 
   return (
-    <section id="proceso" className="relative scroll-mt-24 overflow-hidden bg-[#090e19] py-20 sm:py-28">
+    <section id="proceso" className="relative scroll-mt-24 overflow-hidden bg-[#fff7ed] py-20 sm:py-28">
       <div aria-hidden className="grid-dots absolute inset-0 opacity-40" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6">

@@ -48,7 +48,7 @@ export function Services({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
 
   return (
-    <section id="servicios" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
+    <section id="servicios" className="relative scroll-mt-24 bg-[#f1f5f9] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* header */}
         <div className="max-w-3xl">
@@ -97,7 +97,7 @@ export function Services({ lang }: { lang: Lang }) {
             );
 
             const className =
-              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-white/70 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/40 hover:bg-white";
+              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0] bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/40 hover:shadow-[0_18px_44px_-24px_rgba(15,23,42,0.35)]";
 
             return (
               <Item key={s.title}>

@@ -7,7 +7,7 @@ export function Pricing({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
 
   return (
-    <section id="precios" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
+    <section id="precios" className="relative scroll-mt-24 bg-[#f8fafc] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-xs tracking-[0.2em] text-[#f97316] uppercase">
@@ -23,7 +23,7 @@ export function Pricing({ lang }: { lang: Lang }) {
           {t.pricing.plans.map((plan) => (
             <Item
               key={plan.name}
-              className={`group relative flex flex-col rounded-10 border p-6 transition-colors duration-300 sm:p-7 ${plan.highlight ? "border-[#f97316]/50 bg-gradient-to-b from-[#f97316]/10 to-transparent shadow-[0_0_60px_-20px_rgba(249,115,22,0.55)]" : "border-[#e2e8f0]/10 bg-white/03 hover:border-[#f97316]/30"}`}
+              className={`group relative flex flex-col rounded-10 border p-6 transition-colors duration-300 sm:p-7 ${plan.highlight ? "border-[#f97316]/50 bg-gradient-to-b from-[#f97316]/10 to-white shadow-[0_0_60px_-20px_rgba(249,115,22,0.55)]" : "border-[#e2e8f0] bg-white hover:border-[#f97316]/30"}`}
             >
               <h3 className="text-base font-semibold text-[#0f172a]">{plan.name}</h3>
 
@@ -36,7 +36,7 @@ export function Pricing({ lang }: { lang: Lang }) {
 
               <p className="mt-4 text-sm leading-relaxed text-[#64748b]">{plan.text}</p>
 
-              <ul className="mt-6 space-y-2.5 border-t border-[#e2e8f0]/10 pt-6">
+              <ul className="mt-6 space-y-2.5 border-t border-[#e2e8f0] pt-6">
                 {plan.features.map((f) => (
                   <li key={f} className="flex items-start gap-2 text-sm text-[#64748b]">
                     <svg
@@ -74,7 +74,7 @@ export function Pricing({ lang }: { lang: Lang }) {
             className="inline-flex items-center gap-2 rounded-full bg-[#f97316] px-7 py-3 text-sm font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c]"
           >
             {t.pricing.cta}
-            <span aria-hidden>â†’</span>
+            <span aria-hidden>→</span>
           </a>
         </div>
       </div>

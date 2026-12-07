@@ -27,8 +27,8 @@ export function Contact({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
   const waText =
     lang === "es"
-      ? "Hola ðŸ‘‹ Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi pÃ¡gina web."
-      : "Hi ðŸ‘‹ I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
+      ? "Hola 👋 Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi página web."
+      : "Hi 👋 I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
 
   const emailHref = `mailto:${SITE.email}`;
   const phoneIcon = <Icon d={<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2Z" />} />;
@@ -44,7 +44,7 @@ export function Contact({ lang }: { lang: Lang }) {
   ];
 
   return (
-    <section id="contacto" className="relative scroll-mt-24 overflow-hidden bg-white py-20 sm:py-28">
+    <section id="contacto" className="relative scroll-mt-24 overflow-hidden bg-[#fff7ed] py-20 sm:py-28">
       <div
         aria-hidden
         className="absolute inset-0 -z-10"
@@ -70,10 +70,10 @@ export function Contact({ lang }: { lang: Lang }) {
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
           {/* form */}
           <Reveal>
-            <div className="h-full rounded-[30px] border border-[#e2e8f0]/10 bg-white/70 p-6 backdrop-blur sm:p-8">
+            <div className="h-full rounded-[30px] border border-[#e2e8f0] bg-white p-6 backdrop-blur sm:p-8">
               <ContactForm lang={lang} />
 
-              <div className="mt-7 border-t border-[#e2e8f0]/10 pt-6">
+              <div className="mt-7 border-t border-[#e2e8f0] pt-6">
                 <p className="font-mono text-[11px] tracking-wider text-[#64748b] uppercase">
                   {t.contact.infoTitle}
                 </p>
@@ -120,12 +120,12 @@ export function Contact({ lang }: { lang: Lang }) {
                           href={r.href}
                           target={r.href.startsWith("http") ? "_blank" : undefined}
                           rel={r.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="block rounded-[30px] border border-[#e2e8f0]/10 bg-white/60 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[#f97316]/40"
+                          className="block rounded-[30px] border border-[#e2e8f0] bg-white px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[#f97316]/40"
                         >
                           {inner}
                         </a>
                       ) : (
-                        <div className="rounded-[30px] border border-[#e2e8f0]/10 bg-white/60 px-4 py-3.5">
+                        <div className="rounded-[30px] border border-[#e2e8f0] bg-white px-4 py-3.5">
                           {inner}
                         </div>
                       )}
@@ -134,7 +134,7 @@ export function Contact({ lang }: { lang: Lang }) {
                 })}
               </ul>
 
-              <div className="relative mt-auto overflow-hidden rounded-[30px] border border-[#e2e8f0]/10">
+              <div className="relative mt-auto overflow-hidden rounded-[30px] border border-[#e2e8f0]">
                 <Image
                   src={IMAGES.ingeniero.src}
                   alt={IMAGES.ingeniero.alt}

@@ -34,7 +34,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
   };
 
   const field =
-    "w-full rounded-xl border border-white/12 bg-[#020617]/70 px-4 py-3.5 text-sm text-slate-100 placeholder:text-slate-600 transition-all outline-none focus:border-indigo-500/70 focus:ring-2 focus:ring-indigo-500/25";
+    "w-full rounded-xl border border-[#e2e8f0] bg-white px-4 py-3.5 text-sm text-[#0f172a] placeholder:text-[#94a3b8] transition-all outline-none focus:border-[#f97316] focus:ring-2 focus:ring-[#f97316]/25";
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
@@ -42,12 +42,12 @@ export function ContactForm({ lang }: { lang: Lang }) {
         <div>
           <label htmlFor="cf-name" className="sr-only">{t.name}</label>
           <Input id="cf-name" placeholder={t.name} className={field} {...register("name")} />
-          {errors.name && <p className="mt-1.5 text-xs text-red-400">{errors.name.message}</p>}
+          {errors.name && <p className="mt-1.5 text-xs text-[#dc2626]">{errors.name.message}</p>}
         </div>
         <div>
           <label htmlFor="cf-email" className="sr-only">{t.email}</label>
           <Input id="cf-email" type="email" placeholder={t.email} className={field} {...register("email")} />
-          {errors.email && <p className="mt-1.5 text-xs text-red-400">{errors.email.message}</p>}
+          {errors.email && <p className="mt-1.5 text-xs text-[#dc2626]">{errors.email.message}</p>}
         </div>
       </div>
 
@@ -60,13 +60,13 @@ export function ContactForm({ lang }: { lang: Lang }) {
           className={`${field} min-h-32 resize-y`}
           {...register("message")}
         />
-        {errors.message && <p className="mt-1.5 text-xs text-red-400">{errors.message.message}</p>}
+        {errors.message && <p className="mt-1.5 text-xs text-[#dc2626]">{errors.message.message}</p>}
       </div>
 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="glow-orange inline-flex w-full items-center justify-center gap-2 rounded-full bg-indigo-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 hover:shadow-[0_18px_46px_-14px_rgba(91,108,255,0.9)] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+        className="glow-orange inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#f97316] px-7 py-4 text-sm font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c] hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#ffffff] focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
       >
         {isSubmitting ? t.sending : t.submit}
         {!isSubmitting && (
@@ -77,7 +77,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
       </button>
 
       {status === "ok" && (
-        <p className="flex items-center gap-2 text-sm text-emerald-400" role="status">
+        <p className="flex items-center gap-2 text-sm text-[#16a34a]" role="status">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
             <path d="m5 13 4 4L19 7" />
           </svg>
@@ -85,7 +85,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
         </p>
       )}
       {status === "error" && (
-        <p className="text-sm text-red-400" role="alert">{t.error}</p>
+        <p className="text-sm text-[#dc2626]" role="alert">{t.error}</p>
       )}
     </form>
   );
