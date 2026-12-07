@@ -46,6 +46,71 @@ export const DEMOS = [
   { slug: "eduardo-aloy", name: "Eduardo Aloy", sector: { es: "Cliente real", en: "Real client" } },
 ];
 
+/* Seis destacadas (2 por categoría) que se muestran en la home.
+   Sus demos en vivo viven en nsat-portfolio.vercel.app/demos/<slug>/. */
+export const FEATURED = [
+  {
+    slug: "remodeling",
+    name: "CasaNueva Remodelaciones",
+    category: { es: "Construcción & Servicios", en: "Construction & Services" },
+    desc: {
+      es: "Reformas y remodelación con hero dividido, banda de datos animada y galería en mosaico. Tema oscuro pizarra con granate.",
+      en: "Remodeling and renovations with a split hero, animated stats band and mosaic gallery. Dark slate theme with garnet.",
+    },
+    tags: ["HTML", "CSS", "JS"],
+  },
+  {
+    slug: "restaurant",
+    name: "Doña Elvira Cocina de Hogar",
+    category: { es: "Gastronomía", en: "Gastronomy" },
+    desc: {
+      es: "Cocina tradicional con menú por pestañas y precios, marco dorado y tipografía serif editorial. Tema claro crema y vino.",
+      en: "Home-style cooking with a tabbed menu and prices, golden frame and editorial serif type. Light cream and wine theme.",
+    },
+    tags: ["HTML", "CSS", "JS"],
+  },
+  {
+    slug: "dental",
+    name: "Clínica Sonrisa Clara",
+    category: { es: "Salud & Bienestar", en: "Health & Wellness" },
+    desc: {
+      es: "Clínica dental con hero claro, servicios, testimonios, FAQ y formulario. Paleta turquesa y blanco.",
+      en: "Dental clinic with a light hero, services, testimonials, FAQ and contact form. Turquoise and white palette.",
+    },
+    tags: ["HTML", "CSS", "JS"],
+  },
+  {
+    slug: "pool",
+    name: "AquaCheck Detectores",
+    category: { es: "Construcción & Servicios", en: "Construction & Services" },
+    desc: {
+      es: "Detección de fugas de piscinas con franja de contadores animados, foto ancha con tarjeta y galería con leyendas. Tema claro aqua.",
+      en: "Pool leak detection with an animated counters strip, wide photo with overlay card and captioned gallery. Light aqua theme.",
+    },
+    tags: ["HTML", "CSS", "JS"],
+  },
+  {
+    slug: "gym",
+    name: "Forja Fit Gym",
+    category: { es: "Salud & Bienestar", en: "Health & Wellness" },
+    desc: {
+      es: "Gimnasio con hero asimétrico en diagonal, planes con precios y galería mosaico. Tema oscuro lima y negro.",
+      en: "Gym with a diagonal asymmetric hero, priced plans and mosaic gallery. Dark lime and black theme.",
+    },
+    tags: ["HTML", "CSS", "JS"],
+  },
+  {
+    slug: "software",
+    name: "Nortec Software House",
+    category: { es: "Corporativos", en: "Corporate" },
+    desc: {
+      es: "Software house con hero centrado, ventana de código mecanografiada y chips de tecnología. Tema oscuro índigo y cian.",
+      en: "Software house with a centered hero, typed code window and tech chips. Dark indigo and cyan theme.",
+    },
+    tags: ["Next.js", "React", "JS"],
+  },
+];
+
 export type Copy = (typeof COPY)["es"];
 
 /** Service card — only the first one carries an outbound link. */
@@ -141,11 +206,12 @@ export const COPY = {
     },
     portfolio: {
       kicker: "// portafolio",
-      title: "Siete demos. Siete industrias.",
+      title: "Seis demos destacadas. Seis industrias.",
       subtitle:
-        "Cada demo es una página completa y funcional corriendo en producción real sobre Vercel, con sus propias animaciones e imágenes royalty-free.",
-      cta: "Abrir NSAT Portfolios",
-      note: "Incluye Kinesis, Velocita, Aura, Meridian, Terra, Terravista y Eduardo Aloy.",
+        "Cada demo es una página completa y funcional corriendo en producción real sobre Vercel, con sus propias animaciones e imágenes royalty-free. Abre cualquier demo en vivo con un clic y recorre todo el catálogo en el portafolio.",
+      cta: "Ver todo el portafolio",
+      demo: "VER DEMO",
+      note: "Incluye reformas, gastronomía, salud, gimnasio y software — más los proyectos Kinesis, Velocita, Aura, Meridian, Terra, Terravista y Eduardo Aloy.",
       built: "Construido con Next.js, Framer Motion y GSAP",
       imageAlt: "Código de un proyecto web",
     },
@@ -272,8 +338,8 @@ export const COPY = {
           link: { href: "#servicios", label: "Ver servicios ↓", external: false },
         },
         portafolio: {
-          text: "Puedes ver demos reales que ya corren en producción en nuestro portafolio.",
-          link: { href: "https://nsat-portfolio.vercel.app", label: "Ver portafolio ↗", external: true },
+          text: "Puedes ver demos reales que ya corren en producción en nuestro portafolio completo, con el catálogo entero y demos en vivo.",
+          link: { href: "https://nsat-portfolio.vercel.app/es/portafolio", label: "Ver portafolio ↗", external: true },
         },
         contacto: {
           text: "Con gusto te atiende una persona real. Escríbenos por WhatsApp y respondemos lo antes posible (lunes a sábado).",
@@ -500,11 +566,12 @@ export const COPY = {
     },
     portfolio: {
       kicker: "// portfolio",
-      title: "Seven demos. Seven industries.",
+      title: "Six featured demos. Six industries.",
       subtitle:
-        "Every demo is a complete, functional page running in real production on Vercel, with its own animations and royalty-free imagery.",
-      cta: "Open NSAT Portfolios",
-      note: "Includes Kinesis, Velocita, Aura, Meridian, Terra, Terravista and Eduardo Aloy.",
+        "Every demo is a complete, functional page running in real production on Vercel, with its own animations and royalty-free imagery. Open any live demo with one click and browse the full catalog on the portfolio.",
+      cta: "View full portfolio",
+      demo: "VIEW DEMO",
+      note: "Includes remodeling, gastronomy, health, gym and software — plus the Kinesis, Velocita, Aura, Meridian, Terra, Terravista and Eduardo Aloy projects.",
       built: "Built with Next.js, Framer Motion and GSAP",
       imageAlt: "Code from a web project",
     },
@@ -631,8 +698,8 @@ export const COPY = {
           link: { href: "#servicios", label: "See services ↓", external: false },
         },
         portafolio: {
-          text: "You can see real demos already running in production on our portfolio.",
-          link: { href: "https://nsat-portfolio.vercel.app", label: "View portfolio ↗", external: true },
+          text: "You can see real demos already running in production on our full portfolio, with the entire catalog and live demos.",
+          link: { href: "https://nsat-portfolio.vercel.app/en/portafolio", label: "View portfolio ↗", external: true },
         },
         contacto: {
           text: "A real person will be happy to help. Message us on WhatsApp and we reply as soon as possible (Monday to Saturday).",

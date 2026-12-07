@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { Reveal, Stagger, Item } from "@/components/motion/reveal";
-import { DEMOS, IMAGES, SITE, getCopy, type Lang } from "@/lib/content";
+import { FEATURED, IMAGES, SITE, getCopy, type Lang } from "@/lib/content";
 
 export function Portfolio({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
@@ -41,7 +41,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
 
           <Reveal delay={0.1}>
             <Link
-              href={SITE.portfolio}
+              href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
               className="glow-orange group inline-flex items-center gap-2.5 rounded-full bg-orange-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none"
@@ -54,29 +54,74 @@ export function Portfolio({ lang }: { lang: Lang }) {
           </Reveal>
         </div>
 
-        {/* demo chips */}
-        <Stagger className="mt-12 flex flex-wrap gap-3">
-          {DEMOS.map((d) => (
-            <Item key={d.slug}>
-              <a
-                href={`${SITE.portfolio}/${lang}/${d.slug}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center gap-3 rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:bg-orange-500/10"
-              >
-                <span className="flex size-8 items-center justify-center rounded-lg bg-orange-500/15 font-mono text-[11px] font-bold text-orange-400 transition-colors group-hover:bg-orange-500 group-hover:text-[#0b1220]">
-                  {d.name.slice(0, 2).toUpperCase()}
-                </span>
-                <span className="leading-tight">
-                  <span className="block text-sm font-medium text-slate-100">{d.name}</span>
-                  <span className="block font-mono text-[10.5px] text-slate-500">
-                    {d.sector[lang]}
+        {/* featured cards — 6 destacadas, 3 + 3 */}
+        <Stagger className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {FEATURED.map((f) => (
+            <Item key={f.slug} className="h-full">
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-orange-500/45 hover:shadow-[0_24px_60px_-24px_rgba(249,115,22,0.4)]">
+                {/* window bar */}
+                <div className="flex items-center gap-2.5 border-b border-white/10 bg-white/[0.05] px-4 py-2.5">
+                  <span className="flex shrink-0 gap-1.5" aria-hidden="true">
+                    <i className="size-2.5 rounded-full bg-[#ff5f57]" />
+                    <i className="size-2.5 rounded-full bg-[#febc2e]" />
+                    <i className="size-2.5 rounded-full bg-[#28c840]" />
                   </span>
-                </span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="text-slate-600 transition-all group-hover:translate-x-0.5 group-hover:text-orange-400">
-                  <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-              </a>
+                  <span className="flex min-w-0 flex-1 items-center gap-1.5 rounded-full bg-white/[0.07] px-3 py-1 font-mono text-[10.5px] text-slate-500">
+                    <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0" aria-hidden="true">
+                      <rect x="4" y="10" width="16" height="10" rx="2" />
+                      <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                    </svg>
+                    <span className="truncate">nsat-portfolio.vercel.app/demos/{f.slug}</span>
+                  </span>
+                  <span className="hidden shrink-0 rounded-full border border-orange-500/40 bg-orange-500/10 px-2 py-0.5 font-mono text-[9.5px] font-bold tracking-wider text-orange-400 sm:inline">
+                    ● LIVE
+                  </span>
+                </div>
+
+                {/* preview */}
+                <div className="relative aspect-[16/9] overflow-hidden bg-[#0b1220]">
+                  <Image
+                    src={`/images/previews/${f.slug}.jpg`}
+                    alt={f.name}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.06]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1220]/75 via-transparent to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-[#0b1220]/75 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wide text-orange-300 backdrop-blur">
+                    {f.category[lang]}
+                  </span>
+                </div>
+
+                {/* body */}
+                <div className="flex flex-1 flex-col p-5">
+                  <h3 className="text-base font-semibold text-slate-100">{f.name}</h3>
+                  <p className="mt-2 line-clamp-3 flex-1 text-[13px] leading-relaxed text-slate-400">
+                    {f.desc[lang]}
+                  </p>
+                  <div className="mt-4 flex flex-wrap items-center gap-1.5">
+                    {f.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md border border-white/10 bg-white/[0.05] px-2 py-1 font-mono text-[10px] text-slate-400"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                    <a
+                      href={`${SITE.portfolio}/demos/${f.slug}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-auto inline-flex items-center gap-1 rounded-full border border-orange-500/50 px-3 py-1.5 font-mono text-[10.5px] font-bold text-orange-400 transition-colors hover:bg-orange-500 hover:text-[#0b1220] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none"
+                    >
+                      {t.portfolio.demo}
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </article>
             </Item>
           ))}
         </Stagger>
@@ -88,13 +133,13 @@ export function Portfolio({ lang }: { lang: Lang }) {
               <p className="mt-2 font-mono text-[11.5px] text-slate-500">{t.portfolio.built}</p>
             </div>
             <motion.a
-              href={SITE.portfolio}
+              href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
               whileHover={reduce ? undefined : { x: 4 }}
               className="shrink-0 font-mono text-sm font-semibold text-orange-400 underline decoration-orange-500/40 underline-offset-4 transition-colors hover:text-orange-300"
             >
-              nsat-portfolio.vercel.app →
+              nsat-portfolio.vercel.app/{lang}/portafolio →
             </motion.a>
           </div>
         </Reveal>

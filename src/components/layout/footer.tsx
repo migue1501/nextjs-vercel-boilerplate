@@ -133,7 +133,7 @@ export function Footer({ lang }: { lang: Lang }) {
                 </Link>
               </li>
               <li>
-                <a href={SITE.portfolio} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-orange-400">
+                <a href={`${SITE.portfolio}/${lang}/portafolio`} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-orange-400">
                   {t.footer.portfolio} ↗
                 </a>
               </li>
