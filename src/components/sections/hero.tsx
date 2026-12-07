@@ -106,7 +106,7 @@ export function Hero({ lang }: { lang: Lang }) {
             </Link>
 
             <Link
-              href={SITE.portfolio}
+              href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/[0.05] px-6 py-3.5 text-sm font-semibold text-slate-100 backdrop-blur transition-all hover:border-orange-500/50 hover:bg-white/[0.1] focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:outline-none"
