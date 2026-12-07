@@ -49,20 +49,20 @@ export function Header({ lang }: { lang: Lang }) {
         <div className="mx-auto flex w-[min(1180px,92%)] items-center justify-between gap-4 px-5 sm:px-6">
           {/* logo */}
           <Link href={lang === "es" ? "/" : `/${lang}`} className="flex items-center gap-2.5" aria-label={SITE.name}>
-            <span className="flex size-9 items-center justify-center rounded-6 overflow-hidden">
+            <span className="flex size-14 items-center justify-center rounded-[12px]">
               <Image
-                src="/images/logo-nsat.webp"
+                src="/images/logo-nsat.png"
                 alt="NSAT Computers"
-                width={36}
-                height={36}
+                width={48}
+                height={48}
                 priority
                 loading="eager"
-                className="size-9 object-cover opacity-80"
+                className="size-14 object-contain"
               />
             </span>
             <span className="leading-none">
-              <span className="block text-[13px] font-medium tracking-tight text-[#9aa2c4]">NSAT</span>
-              <span className="block font-mono text-[8.5px] tracking-[0.18em] text-[#5b6cff] uppercase">
+              <span className="block text-[14px] font-bold tracking-tight text-[#e2e8f0]">NSAT</span>
+              <span className="block font-mono text-[10px] tracking-[0.18em] text-[#f97316] uppercase">
                 Computers
               </span>
             </span>
