@@ -57,24 +57,18 @@ export function Footer({ lang }: { lang: Lang }) {
             {/* brand */}
             <div>
               <Link href={lang === "es" ? "/" : `/${lang}`} className="flex items-center gap-2.5" aria-label={SITE.name}>
-                <span
-                  className="flex size-10 items-center justify-center overflow-hidden rounded-10"
-                  style={{
-                    WebkitMaskImage: "radial-gradient(closest-side, black 72%, transparent 100%)",
-                    maskImage: "radial-gradient(closest-side, black 72%, transparent 100%)",
-                  }}
-                >
+                <span className="flex size-9 items-center justify-center rounded-6 overflow-hidden">
                   <Image
                     src="/images/logo-nsat.webp"
                     alt="NSAT Computers"
-                    width={40}
-                    height={40}
-                    className="size-10 object-cover"
+                    width={36}
+                    height={36}
+                    className="size-9 object-cover opacity-70"
                   />
                 </span>
                 <span className="leading-none">
-                  <span className="block text-[15px] font-bold text-[#e2e8f0]">NSAT Computers</span>
-                  <span className="block font-mono text-[9.5px] tracking-[0.18em] text-[#9aa2c4] uppercase">
+                  <span className="block text-[13px] font-medium tracking-tight text-[#9aa2c4]">NSAT Computers</span>
+                  <span className="block font-mono text-[8.5px] tracking-[0.18em] text-[#5b6cff] uppercase">
                     Porlamar · Venezuela
                   </span>
                 </span>

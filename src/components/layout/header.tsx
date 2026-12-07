@@ -48,27 +48,21 @@ export function Header({ lang }: { lang: Lang }) {
       >
         <div className="mx-auto flex w-[min(1180px,92%)] items-center justify-between gap-4 px-5 sm:px-6">
           {/* logo */}
-          <Link href={lang === "es" ? "/" : `/${lang}`} className="group flex items-center gap-2.5" aria-label={SITE.name}>
-            <span
-              className="flex size-10 items-center justify-center overflow-hidden rounded-10 transition-transform duration-300 group-hover:rotate-[-8deg]"
-              style={{
-                WebkitMaskImage: "radial-gradient(closest-side, black 72%, transparent 100%)",
-                maskImage: "radial-gradient(closest-side, black 72%, transparent 100%)",
-              }}
-            >
+          <Link href={lang === "es" ? "/" : `/${lang}`} className="flex items-center gap-2.5" aria-label={SITE.name}>
+            <span className="flex size-9 items-center justify-center rounded-6 overflow-hidden">
               <Image
                 src="/images/logo-nsat.webp"
                 alt="NSAT Computers"
-                width={40}
-                height={40}
+                width={36}
+                height={36}
                 priority
                 loading="eager"
-                className="size-10 object-cover"
+                className="size-9 object-cover opacity-80"
               />
             </span>
             <span className="leading-none">
-              <span className="block text-[15px] font-bold tracking-tight text-[#e2e8f0]">NSAT</span>
-              <span className="block font-mono text-[9.5px] tracking-[0.18em] text-[#f97316] uppercase">
+              <span className="block text-[13px] font-medium tracking-tight text-[#9aa2c4]">NSAT</span>
+              <span className="block font-mono text-[8.5px] tracking-[0.18em] text-[#5b6cff] uppercase">
                 Computers
               </span>
             </span>
