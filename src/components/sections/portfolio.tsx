@@ -11,18 +11,18 @@ export function Portfolio({ lang }: { lang: Lang }) {
   const reduce = useReducedMotion();
 
   return (
-    <section id="portafolio" className="relative scroll-mt-24 overflow-hidden bg-white py-20 sm:py-28">
+    <section id="portafolio" className="relative scroll-mt-24 overflow-hidden py-20 sm:py-28">
       {/* backdrop image */}
-      <div aria-hidden className="absolute inset-0 -z-10">
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[#f8fafc]">
         <Image
           src={IMAGES.coding.src}
           alt=""
           fill
           sizes="100vw"
           quality={60}
-          className="object-cover opacity-[0.14] saturate-[0.6]"
+          className="object-cover opacity-[0.10] saturate-[0.6]"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#020617] via-[#020617]/92 to-[#020617]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#f8fafc]/85 via-[#f8fafc]/75 to-[#f8fafc]" />
       </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
@@ -54,19 +54,19 @@ export function Portfolio({ lang }: { lang: Lang }) {
           </Reveal>
         </div>
 
-        {/* featured cards â€” 6 destacadas, 3 + 3 */}
+        {/* featured cards — 6 destacadas, 3 + 3 */}
         <Stagger className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURED.map((f) => (
             <Item key={f.slug} className="h-full">
-              <article className="group flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-white/40 backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/45 hover:shadow-[0_24px_60px_-24px_rgba(249,115,22,0.4)]">
+              <article className="group flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0] bg-white backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/45 hover:shadow-[0_24px_60px_-24px_rgba(15,23,42,0.35)]">
                 {/* window bar */}
-                <div className="flex items-center gap-2.5 border-b border-[#e2e8f0]/10 bg-[#f97316]/10/05 px-4 py-2.5">
+                <div className="flex items-center gap-2.5 border-b border-[#e2e8f0] bg-[#f97316]/5 px-4 py-2.5">
                   <span className="flex shrink-0 gap-1.5" aria-hidden="true">
                     <i className="size-2.5 rounded-full bg-[#ff5f57]" />
                     <i className="size-2.5 rounded-full bg-[#febc2e]" />
                     <i className="size-2.5 rounded-full bg-[#28c840]" />
                   </span>
-                  <span className="flex min-w-0 flex-1 items-center gap-1.5 rounded-full bg-[#f97316]/10/07 px-3 py-1 font-mono text-[10.5px] text-[#64748b]">
+                  <span className="flex min-w-0 flex-1 items-center gap-1.5 rounded-full bg-white px-3 py-1 font-mono text-[10.5px] text-[#64748b]">
                     <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0" aria-hidden="true">
                       <rect x="4" y="10" width="16" height="10" rx="2" />
                       <path d="M8 10V7a4 4 0 0 1 8 0v3" />
@@ -74,7 +74,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
                     <span className="truncate">nsat-portfolio.vercel.app/demos/{f.slug}</span>
                   </span>
                   <span className="hidden shrink-0 rounded-full border border-[#f97316]/40 bg-[#f97316]/10 px-2 py-0.5 font-mono text-[9.5px] font-bold tracking-wider text-[#f97316] sm:inline">
-                    â— LIVE
+                    ● LIVE
                   </span>
                 </div>
 
@@ -139,7 +139,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
               whileHover={reduce ? undefined : { x: 4 }}
               className="shrink-0 font-mono text-sm font-semibold text-[#f97316] underline decoration-[#f97316]/40 underline-offset-4 transition-colors hover:text-[#0f172a]"
             >
-              nsat-portfolio.vercel.app/{lang}/portafolio â†’
+              nsat-portfolio.vercel.app/{lang}/portafolio →
             </motion.a>
           </div>
         </Reveal>

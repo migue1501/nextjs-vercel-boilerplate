@@ -16,7 +16,7 @@ export function Why({ lang }: { lang: Lang }) {
   const reduce = useReducedMotion();
 
   return (
-    <section id="nosotros" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
+    <section id="nosotros" className="relative scroll-mt-24 bg-[#f1f5f9] py-20 sm:py-28">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
         {/* image */}
         <Reveal className="order-2 lg:order-1">
@@ -65,7 +65,7 @@ export function Why({ lang }: { lang: Lang }) {
           <Stagger className="mt-10 grid gap-4 sm:grid-cols-2">
             {t.why.items.map((w) => (
               <Item key={w.title}>
-                <div className="h-full rounded-10 border border-[#e2e8f0]/10 bg-white/60 p-5 transition-colors duration-300 hover:border-[#f97316]/35">
+                <div className="h-full rounded-10 border border-[#e2e8f0] bg-white p-5 transition-colors duration-300 hover:border-[#f97316]/35">
                   <div className="flex items-start gap-2.5">
                     <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-md bg-[#f97316]/15 text-[#f97316]">
                       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -80,13 +80,13 @@ export function Why({ lang }: { lang: Lang }) {
             ))}
           </Stagger>
 
-          {/* misiÃ³n / visiÃ³n / valores */}
+          {/* misión / visión / valores */}
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 divide-y divide-[#e2e8f0]/8 overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-white/60"
+            className="mt-6 divide-y divide-[#e2e8f0] overflow-hidden rounded-10 border border-[#e2e8f0] bg-white"
           >
             {[
               { k: t.about.misionTitle, v: t.about.mision },

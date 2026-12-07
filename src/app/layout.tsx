@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-san
 const mono = JetBrains_Mono({ subsets: ["latin"], display: "swap", variable: "--font-mono" });
 
 export const viewport: Viewport = {
-  themeColor: "#090e19",
+  themeColor: "#f8fafc",
   width: "device-width",
   initialScale: 1,
 };

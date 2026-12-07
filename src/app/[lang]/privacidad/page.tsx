@@ -37,32 +37,32 @@ export default async function Privacy({ params }: { params: Params }) {
   const t = getCopy(l).privacy;
 
   return (
-    <article className="relative min-h-screen bg-nsat-deep pt-28 pb-24 sm:pt-32">
+    <article className="relative min-h-screen bg-[#f1f5f9] pt-28 pb-24 sm:pt-32">
       <div aria-hidden className="grid-dots absolute inset-0 opacity-40" />
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 -z-10 h-72"
-        style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(91,108,255,0.16), transparent 70%)" }}
+        style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(249,115,22,0.14), transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-3xl px-5 sm:px-6">
         {/* breadcrumb */}
-        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-slate-500">
-          <Link href={l === "es" ? "/" : `/${l}`} className="transition-colors hover:text-indigo-400">
+        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#94a3b8]">
+          <Link href={l === "es" ? "/" : `/${l}`} className="transition-colors hover:text-[#f97316]">
             ~/nsat
           </Link>
-          <span className="mx-2 text-slate-700">/</span>
-          <span className="text-indigo-400">privacidad.md</span>
+          <span className="mx-2 text-[#cbd5e1]">/</span>
+          <span className="text-[#f97316]">privacidad.md</span>
         </nav>
 
         <Reveal>
-          <h1 className="mt-6 text-[clamp(2rem,5vw,3.25rem)] leading-[1.05] font-bold tracking-tight">
+          <h1 className="mt-6 text-[clamp(2rem,5vw,3.25rem)] leading-[1.05] font-bold tracking-tight text-[#0f172a]">
             {t.title}
           </h1>
-          <p className="mt-4 text-lg leading-relaxed text-slate-400">{t.lead}</p>
+          <p className="mt-4 text-lg leading-relaxed text-[#64748b]">{t.lead}</p>
 
-          <div className="mt-6 rounded-2xl border border-indigo-500/25 bg-indigo-500/[0.07] p-5">
-            <p className="text-sm leading-relaxed text-slate-300">{t.intro}</p>
+          <div className="mt-6 rounded-2xl border border-[#f97316]/25 bg-[#fff7ed] p-5">
+            <p className="text-sm leading-relaxed text-[#64748b]">{t.intro}</p>
           </div>
         </Reveal>
 
@@ -70,9 +70,9 @@ export default async function Privacy({ params }: { params: Params }) {
         <Reveal delay={0.06}>
           <nav
             aria-label="Índice"
-            className="mt-10 rounded-2xl border border-white/10 bg-nsat-slate/60 p-5"
+            className="mt-10 rounded-2xl border border-[#e2e8f0] bg-white p-5"
           >
-            <p className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-[#f97316] uppercase">
               {/* index */}
               {l === "es" ? "índice" : "index"}
             </p>
@@ -81,9 +81,9 @@ export default async function Privacy({ params }: { params: Params }) {
                 <li key={s.title}>
                   <a
                     href={`#s-${i}`}
-                    className="flex items-baseline gap-2.5 text-sm text-slate-400 transition-colors hover:text-indigo-400"
+                    className="flex items-baseline gap-2.5 text-sm text-[#64748b] transition-colors hover:text-[#f97316]"
                   >
-                    <span className="font-mono text-[11px] text-slate-600">
+                    <span className="font-mono text-[11px] text-[#94a3b8]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     {s.title}
@@ -100,17 +100,17 @@ export default async function Privacy({ params }: { params: Params }) {
             <Reveal key={s.title} delay={0.03}>
               <section
                 id={`s-${i}`}
-                className="scroll-mt-28 rounded-2xl border border-white/10 bg-nsat-slate/50 p-6 transition-colors hover:border-indigo-500/25 sm:p-7"
+                className="scroll-mt-28 rounded-2xl border border-[#e2e8f0] bg-white p-6 transition-colors hover:border-[#f97316]/30 sm:p-7"
               >
                 <div className="flex items-baseline gap-3">
-                  <span className="font-mono text-xs text-indigo-500">
+                  <span className="font-mono text-xs text-[#f97316]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h2 className="text-lg font-semibold text-slate-100 sm:text-xl">{s.title}</h2>
+                  <h2 className="text-lg font-semibold text-[#0f172a] sm:text-xl">{s.title}</h2>
                 </div>
                 <div className="mt-4 space-y-3">
                   {s.body.map((p, k) => (
-                    <p key={k} className="text-sm leading-relaxed text-slate-400 sm:text-[15px]">
+                    <p key={k} className="text-sm leading-relaxed text-[#64748b] sm:text-[15px]">
                       {p}
                     </p>
                   ))}
@@ -122,26 +122,26 @@ export default async function Privacy({ params }: { params: Params }) {
 
         {/* contact block */}
         <Reveal>
-          <div className="mt-10 rounded-2xl border border-white/10 bg-nsat-slate/60 p-6 sm:p-7">
-            <p className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
+          <div className="mt-10 rounded-2xl border border-[#e2e8f0] bg-white p-6 sm:p-7">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-[#f97316] uppercase">
               {l === "es" ? "contacto" : "contact"}
             </p>
-            <address className="mt-4 space-y-2 not-italic text-sm text-slate-400">
+            <address className="mt-4 space-y-2 not-italic text-sm text-[#64748b]">
               <p>{SITE.address}</p>
               <p>
-                <a href={SITE.phoneHref} className="font-mono text-slate-200 transition-colors hover:text-indigo-400">
+                <a href={SITE.phoneHref} className="font-mono text-[#0f172a] transition-colors hover:text-[#f97316]">
                   {SITE.phone}
                 </a>
               </p>
               <p>
                 <a
                   href={`mailto:${SITE.email}?subject=${encodeURIComponent(l === "es" ? "Privacidad" : "Privacy")}`}
-                  className="font-mono break-all text-slate-200 transition-colors hover:text-indigo-400"
+                  className="font-mono break-all text-[#0f172a] transition-colors hover:text-[#f97316]"
                 >
                   {SITE.email}
                 </a>
               </p>
-              <p className="font-mono text-[12.5px] text-slate-500">{SITE.hours[l]}</p>
+              <p className="font-mono text-[12.5px] text-[#94a3b8]">{SITE.hours[l]}</p>
             </address>
           </div>
         </Reveal>
@@ -150,7 +150,7 @@ export default async function Privacy({ params }: { params: Params }) {
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               href={l === "es" ? "/" : `/${l}`}
-              className="inline-flex items-center gap-2 rounded-full bg-indigo-500 px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#ea580c] focus-visible:ring-2 focus-visible:ring-[#f97316]/50 focus-visible:outline-none"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M19 12H5M12 19l-7-7 7-7" />
@@ -161,7 +161,7 @@ export default async function Privacy({ params }: { params: Params }) {
               href={`${SITE.mainSite}/politica-de-privacidad/`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-indigo-500/50 focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full border border-[#e2e8f0] bg-white px-6 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
             >
               {l === "es" ? "Versión del sitio principal" : "Main site version"}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>

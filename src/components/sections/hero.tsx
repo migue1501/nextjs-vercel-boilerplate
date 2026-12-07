@@ -17,13 +17,13 @@ export function Hero({ lang }: { lang: Lang }) {
 
   const waText =
     lang === "es"
-      ? "Hola ðŸ‘‹ Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi pÃ¡gina web."
-      : "Hi ðŸ‘‹ I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
+      ? "Hola 👋 Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi página web."
+      : "Hi 👋 I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
 
   return (
     <section
       ref={ref}
-      className="relative isolate overflow-hidden border-b border-[#e2e8f0] bg-white pt-24 pb-16 sm:pt-28 md:pt-32 md:pb-24"
+      className="relative isolate overflow-hidden border-b border-[#e2e8f0] bg-[#f8fafc] pt-24 pb-16 sm:pt-28 md:pt-32 md:pb-24"
     >
       {/* photographic backdrop */}
       <motion.div style={{ y: bgY, opacity: fade }} className="absolute inset-0 -z-20">
@@ -35,7 +35,7 @@ export function Hero({ lang }: { lang: Lang }) {
           priority
           sizes="100vw"
           quality={72}
-          className="object-cover object-center opacity-[0.30] saturate-[0.75]"
+          className="object-cover object-center opacity-[0.16] saturate-[0.75]"
         />
       </motion.div>
 
@@ -45,9 +45,9 @@ export function Hero({ lang }: { lang: Lang }) {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(75% 65% at 12% 8%, rgba(249,115,22,0.22), transparent 60%)," +
-            "radial-gradient(60% 60% at 92% 82%, rgba(56,189,248,0.12), transparent 65%)," +
-            "linear-gradient(180deg, rgba(2,6,23,0.72) 0%, rgba(9,14,25,0.94) 78%, #090e19 100%)",
+            "radial-gradient(75% 65% at 12% 8%, rgba(249,115,22,0.16), transparent 60%)," +
+            "radial-gradient(60% 60% at 92% 82%, rgba(56,189,248,0.10), transparent 65%)," +
+            "linear-gradient(180deg, rgba(248,250,252,0.88) 0%, rgba(248,250,252,0.94) 78%, #f8fafc 100%)",
         }}
       />
       <div aria-hidden className="grid-dots absolute inset-0 -z-10 opacity-60" />
@@ -97,7 +97,7 @@ export function Hero({ lang }: { lang: Lang }) {
           >
             <Link
               href="#contacto"
-              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c] hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.85)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#090e19] focus-visible:outline-none"
+              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c] hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.85)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#f8fafc] focus-visible:outline-none"
             >
               {t.hero.ctaPrimary}
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-0.5">
@@ -135,7 +135,7 @@ export function Hero({ lang }: { lang: Lang }) {
             initial={reduce ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.9, delay: 0.5 }}
-            className="mt-12 grid max-w-lg grid-cols-2 gap-x-6 gap-y-6 border-t border-[#e2e8f0]/10 pt-8 sm:grid-cols-4"
+            className="mt-12 grid max-w-lg grid-cols-2 gap-x-6 gap-y-6 border-t border-[#e2e8f0] pt-8 sm:grid-cols-4"
           >
             {t.hero.stats.map((s, i) => (
               <div key={i}>

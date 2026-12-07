@@ -37,7 +37,7 @@ export function Footer({ lang }: { lang: Lang }) {
       color: "#9aa2c4",
     },
     {
-      label: "TelÃ©fono",
+      label: "Teléfono",
       href: SITE.phoneHref,
       path: "M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.3 2.2Z",
       color: "#9aa2c4",
@@ -46,7 +46,7 @@ export function Footer({ lang }: { lang: Lang }) {
 
   return (
     <>
-      <footer className="relative border-t border-[#e2e8f0] bg-white">
+      <footer className="relative border-t border-[#e2e8f0] bg-[#f8fafc]">
         <div
           aria-hidden
           className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#f97316]/60 to-transparent"
@@ -69,7 +69,7 @@ export function Footer({ lang }: { lang: Lang }) {
                 <span className="leading-none">
                   <span className="block text-[14px] font-bold tracking-tight text-[#0f172a]">NSAT Computers</span>
                   <span className="block font-mono text-[9.5px] tracking-[0.18em] text-[#f97316] uppercase">
-                    Porlamar Â· Venezuela
+                    Porlamar · Venezuela
                   </span>
                 </span>
               </Link>
@@ -85,7 +85,7 @@ export function Footer({ lang }: { lang: Lang }) {
                     target={s.href.startsWith("http") ? "_blank" : undefined}
                     rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
                     aria-label={s.label}
-                    className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0]/12 text-[#64748b] transition-all hover:-translate-y-0.5 hover:border-[#f97316]/50 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+                    className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0] text-[#64748b] transition-all hover:-translate-y-0.5 hover:border-[#f97316]/50 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
                   >
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                       <path d={s.path} />
@@ -128,12 +128,12 @@ export function Footer({ lang }: { lang: Lang }) {
                 </li>
                 <li>
                   <a href={`${SITE.portfolio}/${lang}/portafolio`} target="_blank" rel="noopener noreferrer" className="text-sm text-[#64748b] transition-colors hover:text-[#f97316]">
-                    {t.footer.portfolio} â†—
+                    {t.footer.portfolio} ↗
                   </a>
                 </li>
                 <li>
                   <a href={SITE.mainSite} target="_blank" rel="noopener noreferrer" className="text-sm text-[#64748b] transition-colors hover:text-[#f97316]">
-                    {t.footer.mainSite} â†—
+                    {t.footer.mainSite} ↗
                   </a>
                 </li>
                 <li>
@@ -177,7 +177,7 @@ export function Footer({ lang }: { lang: Lang }) {
 
           <div className="mt-12 flex flex-col gap-4 border-t border-[#e2e8f0] pt-7 sm:flex-row sm:items-center sm:justify-between">
             <p className="font-mono text-[11.5px] text-[#64748b]">
-              Â© <span ref={yearRef}>2026</span> {SITE.name}. {t.footer.rights}
+              © <span ref={yearRef}>2026</span> {SITE.name}. {t.footer.rights}
             </p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[11px] text-[#64748b]">
               <span>{t.footer.made}</span>
@@ -194,7 +194,7 @@ export function Footer({ lang }: { lang: Lang }) {
         </div>
       </footer>
 
-      {/* BotÃ³n flotante de WhatsApp */}
+      {/* Botón flotante de WhatsApp */}
       <a
         href="#contacto"
         aria-label="Agendar cita por WhatsApp"
@@ -206,12 +206,12 @@ export function Footer({ lang }: { lang: Lang }) {
         <span>Agendar</span>
       </a>
 
-      {/* BotÃ³n volver arriba */}
+      {/* Botón volver arriba */}
       <button
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         aria-label="Volver arriba"
-        className="fixed right-5 bottom-20 z-40 grid size-11 place-items-center rounded-full border border-[#262b46] bg-white text-[#0f172a] shadow-[0_14px_34px_rgba(0,0,0,0.42)] transition-all duration-300 hover:border-[#f97316] hover:text-[#f97316] opacity-0 pointer-events-none translate-y-3"
+        className="fixed right-5 bottom-20 z-40 grid size-11 place-items-center rounded-full border border-[#e2e8f0] bg-white text-[#0f172a] shadow-[0_14px_34px_rgba(15,23,42,0.18)] transition-all duration-300 hover:border-[#f97316] hover:text-[#f97316] opacity-0 pointer-events-none translate-y-3"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4">
           <path d="m6 15 6-6 6 6" />
