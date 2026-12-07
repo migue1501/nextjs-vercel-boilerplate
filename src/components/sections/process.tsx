@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/reveal";
@@ -20,7 +20,7 @@ export function Process({ lang }: { lang: Lang }) {
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
             {t.process.title}
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-[#9aa2c4] sm:text-lg">
+          <p className="mt-5 text-base leading-relaxed text-[#64748b] sm:text-lg">
             {t.process.subtitle}
           </p>
         </div>
@@ -39,11 +39,11 @@ export function Process({ lang }: { lang: Lang }) {
           {t.process.steps.map((s, i) => (
             <Reveal key={s.title} delay={i * 0.12} className="relative">
               <li className="h-full">
-                <span className="relative z-10 flex size-14 items-center justify-center rounded-10 border border-[#f97316]/35 bg-[#0f172a] font-mono text-lg font-bold text-[#f97316] shadow-[0_10px_30px_-14px_rgba(249,115,22,0.8)]">
+                <span className="relative z-10 flex size-14 items-center justify-center rounded-10 border border-[#f97316]/35 bg-white font-mono text-lg font-bold text-[#f97316] shadow-[0_10px_30px_-14px_rgba(249,115,22,0.8)]">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-5 text-lg font-semibold text-[#e2e8f0]">{s.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#9aa2c4]">{s.text}</p>
+                <h3 className="mt-5 text-lg font-semibold text-[#0f172a]">{s.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#64748b]">{s.text}</p>
               </li>
             </Reveal>
           ))}
@@ -52,3 +52,4 @@ export function Process({ lang }: { lang: Lang }) {
     </section>
   );
 }
+

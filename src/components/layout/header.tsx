@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -42,7 +42,7 @@ export function Header({ lang }: { lang: Lang }) {
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           scrolled || open
-            ? "border-b border-white/10 bg-[#090e19]/95 backdrop-blur-xl"
+            ? "border-b border-[#e2e8f0] bg-[#090e19]/95 backdrop-blur-xl"
             : "border-b border-transparent bg-transparent"
         }`}
       >
@@ -61,7 +61,7 @@ export function Header({ lang }: { lang: Lang }) {
               />
             </span>
             <span className="leading-none">
-              <span className="block text-[14px] font-bold tracking-tight text-[#e2e8f0]">NSAT</span>
+              <span className="block text-[14px] font-bold tracking-tight text-[#0f172a]">NSAT</span>
               <span className="block font-mono text-[10px] tracking-[0.18em] text-[#f97316] uppercase">
                 Computers
               </span>
@@ -74,14 +74,14 @@ export function Header({ lang }: { lang: Lang }) {
               <Link
                 key={n.key}
                 href={n.href}
-                className="relative rounded-10 px-3 py-2 text-[13.5px] text-[#9aa2c4] transition-colors hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316]/60 focus-visible:outline-none"
+                className="relative rounded-10 px-3 py-2 text-[13.5px] text-[#64748b] transition-colors hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316]/60 focus-visible:outline-none"
               >
                 {t.nav[n.key]}
               </Link>
             ))}
             <Link
               href="#contacto"
-              className="hidden rounded-full bg-[#f97316] px-5 py-2.5 text-[13.5px] font-semibold text-[#0b1220] transition-all hover:bg-[#ea580c] hover:shadow-[0_12px_30px_-12px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none sm:inline-flex"
+              className="hidden rounded-full bg-[#f97316] px-5 py-2.5 text-[13.5px] font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c] hover:shadow-[0_12px_30px_-12px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none sm:inline-flex"
             >
               {t.nav.cta}
             </Link>
@@ -92,7 +92,7 @@ export function Header({ lang }: { lang: Lang }) {
             <Link
               href={other === "es" ? "/" : `/${other}`}
               hrefLang={other}
-              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0]/14 font-mono text-[11.5px] font-bold text-[#9aa2c4] transition-all hover:border-[#f97316]/60 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0]/14 font-mono text-[11.5px] font-bold text-[#64748b] transition-all hover:border-[#f97316]/60 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
               aria-label={t.nav.langLabel}
               title={t.nav.langLabel}
             >
@@ -105,7 +105,7 @@ export function Header({ lang }: { lang: Lang }) {
               onClick={() => setOpen((o) => !o)}
               aria-label={open ? t.nav.close : t.nav.menu}
               aria-expanded={open}
-              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0]/14 text-[#e2e8f0] transition-colors hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none lg:hidden"
+              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0]/14 text-[#0f172a] transition-colors hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none lg:hidden"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
                 {open ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -135,10 +135,10 @@ export function Header({ lang }: { lang: Lang }) {
                     <Link
                       href={n.href}
                       onClick={() => setOpen(false)}
-                      className="flex items-center justify-between rounded-10 px-3 py-3 text-[15px] text-[#e2e8f0] transition-colors hover:bg-[#e2e8f0]/05 hover:text-[#f97316]"
+                      className="flex items-center justify-between rounded-10 px-3 py-3 text-[15px] text-[#0f172a] transition-colors hover:bg-[#f97316]/10/05 hover:text-[#f97316]"
                     >
                       {t.nav[n.key]}
-                      <span className="font-mono text-xs text-[#9aa2c4]">
+                      <span className="font-mono text-xs text-[#64748b]">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                     </Link>
@@ -153,7 +153,7 @@ export function Header({ lang }: { lang: Lang }) {
                   <Link
                     href="#contacto"
                     onClick={() => setOpen(false)}
-                    className="rounded-full bg-[#f97316] px-5 py-3 text-center text-sm font-semibold text-[#0b1220]"
+                    className="rounded-full bg-[#f97316] px-5 py-3 text-center text-sm font-semibold text-[#ffffff]"
                   >
                     {t.nav.cta}
                   </Link>
@@ -175,7 +175,7 @@ export function Header({ lang }: { lang: Lang }) {
       {/* backdrop debajo del drawer */}
       {open && (
         <div
-          className="fixed inset-0 z-40 bg-[#020617]/65 backdrop-blur-xs lg:hidden"
+          className="fixed inset-0 z-40 bg-white/65 backdrop-blur-xs lg:hidden"
           onClick={() => setOpen(false)}
           aria-hidden="true"
         />
@@ -183,3 +183,4 @@ export function Header({ lang }: { lang: Lang }) {
     </>
   );
 }
+

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
@@ -15,16 +15,16 @@ export function Terminal({ lang }: { lang: Lang }) {
   const lines: Line[] =
     lang === "es"
       ? [
-          { prompt: "npx", cmd: "create-next-app tu-negocio", out: ["✓ Proyecto inicializado"] },
-          { prompt: "npm", cmd: "run disenar --bilingue", out: ["✓ Español + English", "✓ Paleta de tu marca"] },
-          { prompt: "npm", cmd: "run build --optimize", out: ["✓ Lighthouse 95+", "✓ SEO + accesibilidad"] },
-          { prompt: "vercel", cmd: "deploy --prod", out: ["✓ En línea en 48h", "→ nsatwebdesign.vercel.app"] },
+          { prompt: "npx", cmd: "create-next-app tu-negocio", out: ["âœ“ Proyecto inicializado"] },
+          { prompt: "npm", cmd: "run disenar --bilingue", out: ["âœ“ EspaÃ±ol + English", "âœ“ Paleta de tu marca"] },
+          { prompt: "npm", cmd: "run build --optimize", out: ["âœ“ Lighthouse 95+", "âœ“ SEO + accesibilidad"] },
+          { prompt: "vercel", cmd: "deploy --prod", out: ["âœ“ En lÃ­nea en 48h", "â†’ nsatwebdesign.vercel.app"] },
         ]
       : [
-          { prompt: "npx", cmd: "create-next-app your-business", out: ["✓ Project initialized"] },
-          { prompt: "npm", cmd: "run design --bilingual", out: ["✓ Spanish + English", "✓ Your brand palette"] },
-          { prompt: "npm", cmd: "run build --optimize", out: ["✓ Lighthouse 95+", "✓ SEO + accessibility"] },
-          { prompt: "vercel", cmd: "deploy --prod", out: ["✓ Live in 48h", "→ nsatwebdesign.vercel.app"] },
+          { prompt: "npx", cmd: "create-next-app your-business", out: ["âœ“ Project initialized"] },
+          { prompt: "npm", cmd: "run design --bilingual", out: ["âœ“ Spanish + English", "âœ“ Your brand palette"] },
+          { prompt: "npm", cmd: "run build --optimize", out: ["âœ“ Lighthouse 95+", "âœ“ SEO + accessibility"] },
+          { prompt: "vercel", cmd: "deploy --prod", out: ["âœ“ Live in 48h", "â†’ nsatwebdesign.vercel.app"] },
         ];
 
   const [done, setDone] = useState<number[]>([0, 0, 0, 0]); // typed chars per line
@@ -32,7 +32,7 @@ export function Terminal({ lang }: { lang: Lang }) {
   const [active, setActive] = useState(0);
   const timers = useRef<number[]>([]);
 
-  // Reduced motion renders the finished transcript directly — no state writes.
+  // Reduced motion renders the finished transcript directly â€” no state writes.
   const shownDone = reduce ? lines.map((l) => l.cmd.length) : done;
   const shownRevealed = reduce ? lines.map((l) => l.out.length) : revealed;
   const shownActive = reduce ? lines.length : active;
@@ -100,13 +100,13 @@ export function Terminal({ lang }: { lang: Lang }) {
         }}
       />
 
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#020617]/95 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] backdrop-blur">
+      <div className="overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white/95 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] backdrop-blur">
         {/* title bar */}
-        <div className="flex items-center gap-2 border-b border-white/10 bg-white/[0.04] px-4 py-3">
+        <div className="flex items-center gap-2 border-b border-[#e2e8f0] bg-white/[0.04] px-4 py-3">
           <span className="size-3 rounded-full bg-[#ff5f57]" />
           <span className="size-3 rounded-full bg-[#febc2e]" />
           <span className="size-3 rounded-full bg-[#28c840]" />
-          <span className="ml-3 truncate font-mono text-[11px] tracking-wide text-slate-400 sm:text-xs">
+          <span className="ml-3 truncate font-mono text-[11px] tracking-wide text-[#64748b] sm:text-xs">
             {t.hero.terminalTitle}
           </span>
         </div>
@@ -123,9 +123,9 @@ export function Terminal({ lang }: { lang: Lang }) {
             return (
               <div key={i} className="space-y-1.5">
                 <div className="flex flex-wrap items-baseline gap-x-2 break-words">
-                  <span className="text-[#22c55e]">➜</span>
+                  <span className="text-[#22c55e]">âžœ</span>
                   <span className="text-sky-400">~/nsat</span>
-                  <span className="text-indigo-400">{l.prompt}</span>
+                  <span className="text-[#f97316]">{l.prompt}</span>
                   <span className="text-slate-200">
                     {l.cmd.slice(0, typed)}
                     {typed < l.cmd.length && <i className="caret not-italic" />}
@@ -144,7 +144,7 @@ export function Terminal({ lang }: { lang: Lang }) {
           {/* idle cursor line */}
           {shownActive >= lines.length && (
             <div className="flex items-baseline gap-2">
-              <span className="text-[#22c55e]">➜</span>
+              <span className="text-[#22c55e]">âžœ</span>
               <span className="text-sky-400">~/nsat</span>
               <i className="caret not-italic" />
             </div>
@@ -154,3 +154,4 @@ export function Terminal({ lang }: { lang: Lang }) {
     </motion.div>
   );
 }
+

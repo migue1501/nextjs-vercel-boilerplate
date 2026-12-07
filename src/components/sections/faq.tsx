@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Reveal } from "@/components/motion/reveal";
@@ -26,10 +26,10 @@ export function Faq({ lang }: { lang: Lang }) {
         </div>
 
         <Reveal>
-          <Accordion className="rounded-10 border border-[#e2e8f0]/10 bg-[#0f172a]/60 px-5 sm:px-6">
+          <Accordion className="rounded-10 border border-[#e2e8f0]/10 bg-white/60 px-5 sm:px-6">
             {t.faq.items.map((f, i) => (
               <AccordionItem key={i} value={`item-${i}`} className="!border-[#e2e8f0]/10">
-                <AccordionTrigger className="py-5 text-[15px] text-[#e2e8f0] hover:no-underline">
+                <AccordionTrigger className="py-5 text-[15px] text-[#0f172a] hover:no-underline">
                   <span className="flex items-start gap-3 text-left">
                     <span className="mt-0.5 font-mono text-xs text-[#f97316]">
                       {String(i + 1).padStart(2, "0")}
@@ -37,7 +37,7 @@ export function Faq({ lang }: { lang: Lang }) {
                     {f.q}
                   </span>
                 </AccordionTrigger>
-                <AccordionContent className="text-sm leading-relaxed text-[#9aa2c4]">
+                <AccordionContent className="text-sm leading-relaxed text-[#64748b]">
                   {f.a}
                 </AccordionContent>
               </AccordionItem>
@@ -48,3 +48,4 @@ export function Faq({ lang }: { lang: Lang }) {
     </section>
   );
 }
+

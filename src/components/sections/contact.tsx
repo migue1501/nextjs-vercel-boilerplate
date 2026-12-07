@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import { Reveal } from "@/components/motion/reveal";
@@ -27,8 +27,8 @@ export function Contact({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
   const waText =
     lang === "es"
-      ? "Hola 👋 Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi página web."
-      : "Hi 👋 I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
+      ? "Hola ðŸ‘‹ Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi pÃ¡gina web."
+      : "Hi ðŸ‘‹ I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
 
   const emailHref = `mailto:${SITE.email}`;
   const phoneIcon = <Icon d={<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2Z" />} />;
@@ -44,7 +44,7 @@ export function Contact({ lang }: { lang: Lang }) {
   ];
 
   return (
-    <section id="contacto" className="relative scroll-mt-24 overflow-hidden bg-[#020617] py-20 sm:py-28">
+    <section id="contacto" className="relative scroll-mt-24 overflow-hidden bg-white py-20 sm:py-28">
       <div
         aria-hidden
         className="absolute inset-0 -z-10"
@@ -62,7 +62,7 @@ export function Contact({ lang }: { lang: Lang }) {
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
             {t.contact.title}
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-[#9aa2c4] sm:text-lg">
+          <p className="mt-5 text-base leading-relaxed text-[#64748b] sm:text-lg">
             {t.contact.subtitle}
           </p>
         </div>
@@ -70,11 +70,11 @@ export function Contact({ lang }: { lang: Lang }) {
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
           {/* form */}
           <Reveal>
-            <div className="h-full rounded-[30px] border border-[#e2e8f0]/10 bg-[#0f172a]/70 p-6 backdrop-blur sm:p-8">
+            <div className="h-full rounded-[30px] border border-[#e2e8f0]/10 bg-white/70 p-6 backdrop-blur sm:p-8">
               <ContactForm lang={lang} />
 
               <div className="mt-7 border-t border-[#e2e8f0]/10 pt-6">
-                <p className="font-mono text-[11px] tracking-wider text-[#9aa2c4] uppercase">
+                <p className="font-mono text-[11px] tracking-wider text-[#64748b] uppercase">
                   {t.contact.infoTitle}
                 </p>
                 <a
@@ -103,10 +103,10 @@ export function Contact({ lang }: { lang: Lang }) {
                         {r.icon}
                       </span>
                       <span className="min-w-0">
-                        <span className="block font-mono text-[10.5px] tracking-wider text-[#9aa2c4] uppercase">
+                        <span className="block font-mono text-[10.5px] tracking-wider text-[#64748b] uppercase">
                           {r.label}
                         </span>
-                        <span className="mt-0.5 block text-sm break-words text-[#e2e8f0]">
+                        <span className="mt-0.5 block text-sm break-words text-[#0f172a]">
                           {r.value}
                         </span>
                       </span>
@@ -120,12 +120,12 @@ export function Contact({ lang }: { lang: Lang }) {
                           href={r.href}
                           target={r.href.startsWith("http") ? "_blank" : undefined}
                           rel={r.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="block rounded-[30px] border border-[#e2e8f0]/10 bg-[#0f172a]/60 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[#f97316]/40"
+                          className="block rounded-[30px] border border-[#e2e8f0]/10 bg-white/60 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[#f97316]/40"
                         >
                           {inner}
                         </a>
                       ) : (
-                        <div className="rounded-[30px] border border-[#e2e8f0]/10 bg-[#0f172a]/60 px-4 py-3.5">
+                        <div className="rounded-[30px] border border-[#e2e8f0]/10 bg-white/60 px-4 py-3.5">
                           {inner}
                         </div>
                       )}
@@ -145,8 +145,8 @@ export function Contact({ lang }: { lang: Lang }) {
                 />
                 <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#020617] via-[#020617]/35 to-transparent" />
                 <div className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-3">
-                  <span className="font-mono text-[11px] text-[#9aa2c4]">{SITE.address}</span>
-                  <span className="font-mono text-[10px] text-[#9aa2c4]">{IMAGES.ingeniero.credit}</span>
+                  <span className="font-mono text-[11px] text-[#64748b]">{SITE.address}</span>
+                  <span className="font-mono text-[10px] text-[#64748b]">{IMAGES.ingeniero.credit}</span>
                 </div>
               </div>
             </div>
@@ -156,3 +156,4 @@ export function Contact({ lang }: { lang: Lang }) {
     </section>
   );
 }
+

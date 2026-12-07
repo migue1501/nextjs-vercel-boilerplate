@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { Stagger, Item } from "@/components/motion/reveal";
@@ -58,7 +58,7 @@ export function Services({ lang }: { lang: Lang }) {
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
             {t.services.title}
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-[#9aa2c4] sm:text-lg">
+          <p className="mt-5 text-base leading-relaxed text-[#64748b] sm:text-lg">
             {t.services.subtitle}
           </p>
         </div>
@@ -83,8 +83,8 @@ export function Services({ lang }: { lang: Lang }) {
                     {ICONS[s.icon]}
                   </svg>
                 </span>
-                <h3 className="mt-5 text-lg font-semibold text-[#e2e8f0]">{s.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#9aa2c4]">{s.text}</p>
+                <h3 className="mt-5 text-lg font-semibold text-[#0f172a]">{s.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#64748b]">{s.text}</p>
                 {"link" in s && s.link && (
                   <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs text-[#f97316] transition-all group-hover:gap-2.5">
                     {s.link.label}
@@ -97,7 +97,7 @@ export function Services({ lang }: { lang: Lang }) {
             );
 
             const className =
-              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-[#0f172a]/70 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/40 hover:bg-[#0f172a]";
+              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-white/70 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/40 hover:bg-white";
 
             return (
               <Item key={s.title}>
@@ -130,8 +130,9 @@ export function Services({ lang }: { lang: Lang }) {
           })}
         </Stagger>
 
-        <p className="mt-8 font-mono text-[11px] text-[#9aa2c4]">{t.services.credit}</p>
+        <p className="mt-8 font-mono text-[11px] text-[#64748b]">{t.services.credit}</p>
       </div>
     </section>
   );
 }
+

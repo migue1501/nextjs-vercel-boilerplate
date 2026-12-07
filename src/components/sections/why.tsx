@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
@@ -36,15 +36,15 @@ export function Why({ lang }: { lang: Lang }) {
                 className="aspect-[4/3] w-full object-cover"
               />
               <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#020617] via-[#020617]/25 to-transparent" />
-              <div className="absolute right-4 bottom-4 left-4 flex items-center gap-2 rounded-10 border border-[#e2e8f0]/12 bg-[#020617]/85 px-3.5 py-2.5 backdrop-blur">
+              <div className="absolute right-4 bottom-4 left-4 flex items-center gap-2 rounded-10 border border-[#e2e8f0]/12 bg-white/85 px-3.5 py-2.5 backdrop-blur">
                 <span className="relative flex size-2">
                   <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#25d366] opacity-75" />
                   <span className="relative inline-flex size-2 rounded-full bg-[#25d366]" />
                 </span>
-                <span className="font-mono text-[11px] text-[#9aa2c4]">nsatcomputers@gmail.com</span>
+                <span className="font-mono text-[11px] text-[#64748b]">nsatcomputers@gmail.com</span>
               </div>
             </div>
-            <p className="mt-3 text-right font-mono text-[10.5px] text-[#9aa2c4]">
+            <p className="mt-3 text-right font-mono text-[10.5px] text-[#64748b]">
               {IMAGES.escritorio.credit}
             </p>
           </div>
@@ -58,35 +58,35 @@ export function Why({ lang }: { lang: Lang }) {
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
             {t.why.title}
           </h2>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#9aa2c4] sm:text-lg">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#64748b] sm:text-lg">
             {t.why.subtitle}
           </p>
 
           <Stagger className="mt-10 grid gap-4 sm:grid-cols-2">
             {t.why.items.map((w) => (
               <Item key={w.title}>
-                <div className="h-full rounded-10 border border-[#e2e8f0]/10 bg-[#0f172a]/60 p-5 transition-colors duration-300 hover:border-[#f97316]/35">
+                <div className="h-full rounded-10 border border-[#e2e8f0]/10 bg-white/60 p-5 transition-colors duration-300 hover:border-[#f97316]/35">
                   <div className="flex items-start gap-2.5">
                     <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-md bg-[#f97316]/15 text-[#f97316]">
                       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                         <path d="m5 13 4 4L19 7" />
                       </svg>
                     </span>
-                    <h3 className="text-[15px] font-semibold text-[#e2e8f0]">{w.title}</h3>
+                    <h3 className="text-[15px] font-semibold text-[#0f172a]">{w.title}</h3>
                   </div>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#9aa2c4]">{w.text}</p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#64748b]">{w.text}</p>
                 </div>
               </Item>
             ))}
           </Stagger>
 
-          {/* misión / visión / valores */}
+          {/* misiÃ³n / visiÃ³n / valores */}
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 divide-y divide-[#e2e8f0]/8 overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-[#0f172a]/60"
+            className="mt-6 divide-y divide-[#e2e8f0]/8 overflow-hidden rounded-10 border border-[#e2e8f0]/10 bg-white/60"
           >
             {[
               { k: t.about.misionTitle, v: t.about.mision },
@@ -97,14 +97,14 @@ export function Why({ lang }: { lang: Lang }) {
                 <span className="w-20 shrink-0 font-mono text-[11px] tracking-wider text-[#f97316] uppercase">
                   {row.k}
                 </span>
-                <span className="text-sm leading-relaxed text-[#9aa2c4]">{row.v}</span>
+                <span className="text-sm leading-relaxed text-[#64748b]">{row.v}</span>
               </div>
             ))}
           </motion.div>
 
           <ul className="mt-6 space-y-2.5">
             {t.about.bullets.map((b) => (
-              <li key={b} className="flex items-start gap-2.5 text-sm text-[#9aa2c4]">
+              <li key={b} className="flex items-start gap-2.5 text-sm text-[#64748b]">
                 {CHECK}
                 {b}
               </li>
@@ -115,3 +115,4 @@ export function Why({ lang }: { lang: Lang }) {
     </section>
   );
 }
+

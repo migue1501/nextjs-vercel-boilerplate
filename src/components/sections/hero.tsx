@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -17,13 +17,13 @@ export function Hero({ lang }: { lang: Lang }) {
 
   const waText =
     lang === "es"
-      ? "Hola 👋 Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi página web."
-      : "Hi 👋 I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
+      ? "Hola ðŸ‘‹ Vengo de nsatwebdesign.vercel.app. Quiero cotizar mi pÃ¡gina web."
+      : "Hi ðŸ‘‹ I came from nsatwebdesign.vercel.app. I'd like a quote for my website.";
 
   return (
     <section
       ref={ref}
-      className="relative isolate overflow-hidden border-b border-white/10 bg-[#020617] pt-24 pb-16 sm:pt-28 md:pt-32 md:pb-24"
+      className="relative isolate overflow-hidden border-b border-[#e2e8f0] bg-white pt-24 pb-16 sm:pt-28 md:pt-32 md:pb-24"
     >
       {/* photographic backdrop */}
       <motion.div style={{ y: bgY, opacity: fade }} className="absolute inset-0 -z-20">
@@ -84,7 +84,7 @@ export function Hero({ lang }: { lang: Lang }) {
             initial={reduce ? false : { opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 max-w-xl text-base leading-relaxed text-[#9aa2c4] sm:text-lg"
+            className="mt-6 max-w-xl text-base leading-relaxed text-[#64748b] sm:text-lg"
           >
             {t.hero.subtitle}
           </motion.p>
@@ -97,7 +97,7 @@ export function Hero({ lang }: { lang: Lang }) {
           >
             <Link
               href="#contacto"
-              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-[#ea580c] hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.85)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#090e19] focus-visible:outline-none"
+              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-[#ffffff] transition-all hover:bg-[#ea580c] hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.85)] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#090e19] focus-visible:outline-none"
             >
               {t.hero.ctaPrimary}
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-0.5">
@@ -109,7 +109,7 @@ export function Hero({ lang }: { lang: Lang }) {
               href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-[#e2e8f0]/18 bg-[#e2e8f0]/05 px-6 py-3.5 text-sm font-semibold text-[#e2e8f0] backdrop-blur transition-all hover:border-[#f97316]/50 hover:bg-[#e2e8f0]/10 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full border border-[#e2e8f0]/18 bg-[#f97316]/10/05 px-6 py-3.5 text-sm font-semibold text-[#0f172a] backdrop-blur transition-all hover:border-[#f97316]/50 hover:bg-[#f97316]/10/10 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
             >
               {t.hero.ctaSecondary}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -144,7 +144,7 @@ export function Hero({ lang }: { lang: Lang }) {
                   <span className="block font-mono text-2xl font-bold text-[#f97316] sm:text-[1.7rem]">
                     {s.value}
                   </span>
-                  <span className="mt-1 block text-[11.5px] leading-tight text-[#9aa2c4] sm:text-xs">
+                  <span className="mt-1 block text-[11.5px] leading-tight text-[#64748b] sm:text-xs">
                     {s.label}
                   </span>
                 </dd>
@@ -167,7 +167,7 @@ export function Hero({ lang }: { lang: Lang }) {
         transition={{ delay: 1.6 }}
         className="pointer-events-none absolute bottom-5 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 lg:flex"
       >
-        <span className="font-mono text-[10px] tracking-[0.25em] text-[#9aa2c4] uppercase">
+        <span className="font-mono text-[10px] tracking-[0.25em] text-[#64748b] uppercase">
           {t.hero.scroll}
         </span>
         <span className="h-9 w-px bg-gradient-to-b from-[#f97316]/70 to-transparent" />
@@ -175,3 +175,4 @@ export function Hero({ lang }: { lang: Lang }) {
     </section>
   );
 }
+
