@@ -20,7 +20,7 @@ export function Marquee({ lang }: { lang: Lang }) {
             key={`${s}-${i}`}
             className="flex shrink-0 items-center gap-10 font-mono text-sm tracking-wide whitespace-nowrap text-slate-500 sm:gap-14 sm:text-base"
           >
-            <span className="text-orange-500/70">◆</span>
+            <span className="text-indigo-500/70">◆</span>
             <span className="transition-colors hover:text-slate-200">{s}</span>
           </span>
         ))}
@@ -28,3 +28,4 @@ export function Marquee({ lang }: { lang: Lang }) {
     </section>
   );
 }
+

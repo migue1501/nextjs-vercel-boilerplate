@@ -49,7 +49,7 @@ export function Footer({ lang }: { lang: Lang }) {
     <footer className="relative border-t border-white/10 bg-nsat-ink">
       <div
         aria-hidden
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-orange-500/60 to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-500/60 to-transparent"
       />
 
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-6 sm:py-16">
@@ -91,7 +91,7 @@ export function Footer({ lang }: { lang: Lang }) {
                   target={s.href.startsWith("http") ? "_blank" : undefined}
                   rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
                   aria-label={s.label}
-                  className="flex size-9 items-center justify-center rounded-lg border border-white/12 text-slate-400 transition-all hover:-translate-y-0.5 hover:border-orange-500/50 hover:text-orange-400 focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none"
+                  className="flex size-9 items-center justify-center rounded-lg border border-white/12 text-slate-400 transition-all hover:-translate-y-0.5 hover:border-indigo-500/50 hover:text-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none"
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                     <path d={s.path} />
@@ -103,7 +103,7 @@ export function Footer({ lang }: { lang: Lang }) {
 
           {/* services */}
           <nav aria-label={t.footer.servicesTitle}>
-            <h3 className="font-mono text-[11px] tracking-[0.18em] text-orange-500 uppercase">
+            <h3 className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
               {t.footer.servicesTitle}
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -112,7 +112,7 @@ export function Footer({ lang }: { lang: Lang }) {
                   <Link
                     href={s.href}
                     {...(s.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="text-sm text-slate-500 transition-colors hover:text-orange-400"
+                    className="text-sm text-slate-500 transition-colors hover:text-indigo-400"
                   >
                     {s.label}
                   </Link>
@@ -123,27 +123,27 @@ export function Footer({ lang }: { lang: Lang }) {
 
           {/* links */}
           <nav aria-label={t.footer.linksTitle}>
-            <h3 className="font-mono text-[11px] tracking-[0.18em] text-orange-500 uppercase">
+            <h3 className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
               {t.footer.linksTitle}
             </h3>
             <ul className="mt-4 space-y-2.5">
               <li>
-                <Link href={lang === "es" ? "/en" : "/"} className="text-sm text-slate-500 transition-colors hover:text-orange-400">
+                <Link href={lang === "es" ? "/en" : "/"} className="text-sm text-slate-500 transition-colors hover:text-indigo-400">
                   {t.footer.langLink}
                 </Link>
               </li>
               <li>
-                <a href={`${SITE.portfolio}/${lang}/portafolio`} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-orange-400">
+                <a href={`${SITE.portfolio}/${lang}/portafolio`} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-indigo-400">
                   {t.footer.portfolio} ↗
                 </a>
               </li>
               <li>
-                <a href={SITE.mainSite} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-orange-400">
+                <a href={SITE.mainSite} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-indigo-400">
                   {t.footer.mainSite} ↗
                 </a>
               </li>
               <li>
-                <a href={`${SITE.mainSite}/#contacto`} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-orange-400">
+                <a href={`${SITE.mainSite}/#contacto`} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-500 transition-colors hover:text-indigo-400">
                   {t.nav.contacto}
                 </a>
               </li>
@@ -152,7 +152,7 @@ export function Footer({ lang }: { lang: Lang }) {
 
           {/* legal + contact */}
           <div>
-            <h3 className="font-mono text-[11px] tracking-[0.18em] text-orange-500 uppercase">
+            <h3 className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
               {t.footer.legalTitle}
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -161,7 +161,7 @@ export function Footer({ lang }: { lang: Lang }) {
                   <Link
                     href={l.href}
                     {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="text-sm text-slate-500 transition-colors hover:text-orange-400"
+                    className="text-sm text-slate-500 transition-colors hover:text-indigo-400"
                   >
                     {l.label}
                   </Link>
@@ -170,10 +170,10 @@ export function Footer({ lang }: { lang: Lang }) {
             </ul>
 
             <address className="mt-6 space-y-1.5 not-italic">
-              <a href={SITE.phoneHref} className="block font-mono text-[12.5px] text-slate-400 transition-colors hover:text-orange-400">
+              <a href={SITE.phoneHref} className="block font-mono text-[12.5px] text-slate-400 transition-colors hover:text-indigo-400">
                 {SITE.phone}
               </a>
-              <a href={`mailto:${SITE.email}`} className="block font-mono text-[12.5px] break-all text-slate-400 transition-colors hover:text-orange-400">
+              <a href={`mailto:${SITE.email}`} className="block font-mono text-[12.5px] break-all text-slate-400 transition-colors hover:text-indigo-400">
                 {SITE.email}
               </a>
               <p className="font-mono text-[11.5px] text-slate-600">{SITE.hours[lang]}</p>
@@ -191,7 +191,7 @@ export function Footer({ lang }: { lang: Lang }) {
               href="https://pixabay.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-orange-400"
+              className="transition-colors hover:text-indigo-400"
             >
               {t.footer.credits}
             </a>

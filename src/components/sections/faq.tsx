@@ -11,7 +11,7 @@ export function Faq({ lang }: { lang: Lang }) {
     <section id="faq" className="relative scroll-mt-24 bg-nsat-deep py-20 sm:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
-          <p className="font-mono text-xs tracking-[0.2em] text-orange-500 uppercase">
+          <p className="font-mono text-xs tracking-[0.2em] text-indigo-500 uppercase">
             {t.faq.kicker}
           </p>
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
@@ -19,7 +19,7 @@ export function Faq({ lang }: { lang: Lang }) {
           </h2>
           <div
             aria-hidden
-            className="mt-8 hidden size-28 items-center justify-center rounded-3xl border border-orange-500/25 bg-orange-500/10 font-mono text-4xl text-orange-400/80 lg:flex float-slow"
+            className="mt-8 hidden size-28 items-center justify-center rounded-3xl border border-indigo-500/25 bg-indigo-500/10 font-mono text-4xl text-indigo-400/80 lg:flex float-slow"
           >
             ?
           </div>
@@ -31,7 +31,7 @@ export function Faq({ lang }: { lang: Lang }) {
               <AccordionItem key={i} value={`item-${i}`} className="!border-white/10">
                 <AccordionTrigger className="py-5 text-[15px] text-slate-100 hover:no-underline">
                   <span className="flex items-start gap-3 text-left">
-                    <span className="mt-0.5 font-mono text-xs text-orange-500">
+                    <span className="mt-0.5 font-mono text-xs text-indigo-500">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     {f.q}

@@ -28,7 +28,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs tracking-[0.2em] text-orange-500 uppercase">
+            <p className="font-mono text-xs tracking-[0.2em] text-indigo-500 uppercase">
               {t.portfolio.kicker}
             </p>
             <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
@@ -44,7 +44,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
               href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
-              className="glow-orange group inline-flex items-center gap-2.5 rounded-full bg-orange-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none"
+              className="glow-orange group inline-flex items-center gap-2.5 rounded-full bg-indigo-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 hover:shadow-[0_18px_46px_-14px_rgba(91,108,255,0.9)] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none"
             >
               {t.portfolio.cta}
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
@@ -58,7 +58,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
         <Stagger className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURED.map((f) => (
             <Item key={f.slug} className="h-full">
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-orange-500/45 hover:shadow-[0_24px_60px_-24px_rgba(249,115,22,0.4)]">
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-indigo-500/45 hover:shadow-[0_24px_60px_-24px_rgba(91,108,255,0.4)]">
                 {/* window bar */}
                 <div className="flex items-center gap-2.5 border-b border-white/10 bg-white/[0.05] px-4 py-2.5">
                   <span className="flex shrink-0 gap-1.5" aria-hidden="true">
@@ -73,7 +73,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
                     </svg>
                     <span className="truncate">nsat-portfolio.vercel.app/demos/{f.slug}</span>
                   </span>
-                  <span className="hidden shrink-0 rounded-full border border-orange-500/40 bg-orange-500/10 px-2 py-0.5 font-mono text-[9.5px] font-bold tracking-wider text-orange-400 sm:inline">
+                  <span className="hidden shrink-0 rounded-full border border-indigo-500/40 bg-indigo-500/10 px-2 py-0.5 font-mono text-[9.5px] font-bold tracking-wider text-indigo-400 sm:inline">
                     ● LIVE
                   </span>
                 </div>
@@ -88,7 +88,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
                     className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.06]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0b1220]/75 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-[#0b1220]/75 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wide text-orange-300 backdrop-blur">
+                  <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-[#0b1220]/75 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wide text-indigo-300 backdrop-blur">
                     {f.category[lang]}
                   </span>
                 </div>
@@ -112,7 +112,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
                       href={`${SITE.portfolio}/demos/${f.slug}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="ml-auto inline-flex items-center gap-1 rounded-full border border-orange-500/50 px-3 py-1.5 font-mono text-[10.5px] font-bold text-orange-400 transition-colors hover:bg-orange-500 hover:text-[#0b1220] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none"
+                      className="ml-auto inline-flex items-center gap-1 rounded-full border border-indigo-500/50 px-3 py-1.5 font-mono text-[10.5px] font-bold text-indigo-400 transition-colors hover:bg-indigo-500 hover:text-[#0b1220] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none"
                     >
                       {t.portfolio.demo}
                       <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -127,7 +127,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
         </Stagger>
 
         <Reveal delay={0.15} className="mt-10">
-          <div className="flex flex-col gap-5 rounded-2xl border border-orange-500/25 bg-gradient-to-r from-orange-500/10 via-transparent to-transparent p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+          <div className="flex flex-col gap-5 rounded-2xl border border-indigo-500/25 bg-gradient-to-r from-indigo-500/10 via-transparent to-transparent p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
             <div>
               <p className="text-sm leading-relaxed text-slate-300">{t.portfolio.note}</p>
               <p className="mt-2 font-mono text-[11.5px] text-slate-500">{t.portfolio.built}</p>
@@ -137,7 +137,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
               target="_blank"
               rel="noopener noreferrer"
               whileHover={reduce ? undefined : { x: 4 }}
-              className="shrink-0 font-mono text-sm font-semibold text-orange-400 underline decoration-orange-500/40 underline-offset-4 transition-colors hover:text-orange-300"
+              className="shrink-0 font-mono text-sm font-semibold text-indigo-400 underline decoration-indigo-500/40 underline-offset-4 transition-colors hover:text-indigo-300"
             >
               nsat-portfolio.vercel.app/{lang}/portafolio →
             </motion.a>

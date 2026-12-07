@@ -44,13 +44,13 @@ export function Contact({ lang }: { lang: Lang }) {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(55% 55% at 85% 15%, rgba(249,115,22,0.16), transparent 65%), radial-gradient(50% 50% at 8% 90%, rgba(37,211,102,0.10), transparent 65%)",
+            "radial-gradient(55% 55% at 85% 15%, rgba(91,108,255,0.16), transparent 65%), radial-gradient(50% 50% at 8% 90%, rgba(37,211,102,0.10), transparent 65%)",
         }}
       />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs tracking-[0.2em] text-orange-500 uppercase">
+          <p className="font-mono text-xs tracking-[0.2em] text-indigo-500 uppercase">
             {t.contact.kicker}
           </p>
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
@@ -93,7 +93,7 @@ export function Contact({ lang }: { lang: Lang }) {
                 {rows.map((r) => {
                   const inner = (
                     <span className="flex items-start gap-3.5">
-                      <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-xl border border-orange-500/25 bg-orange-500/10 text-orange-400">
+                      <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-xl border border-indigo-500/25 bg-indigo-500/10 text-indigo-400">
                         {r.icon}
                       </span>
                       <span className="min-w-0">
@@ -114,7 +114,7 @@ export function Contact({ lang }: { lang: Lang }) {
                           href={r.href}
                           target={r.href.startsWith("http") ? "_blank" : undefined}
                           rel={r.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="block rounded-2xl border border-white/10 bg-nsat-slate/60 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-orange-500/40"
+                          className="block rounded-2xl border border-white/10 bg-nsat-slate/60 px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-indigo-500/40"
                         >
                           {inner}
                         </a>

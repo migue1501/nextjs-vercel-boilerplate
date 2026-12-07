@@ -52,7 +52,7 @@ export function Services({ lang }: { lang: Lang }) {
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* header */}
         <div className="max-w-3xl">
-          <p className="font-mono text-xs tracking-[0.2em] text-orange-500 uppercase">
+          <p className="font-mono text-xs tracking-[0.2em] text-indigo-500 uppercase">
             {t.services.kicker}
           </p>
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
@@ -68,7 +68,7 @@ export function Services({ lang }: { lang: Lang }) {
           {t.services.items.map((s) => {
             const body = (
               <>
-                <span className="inline-flex size-12 items-center justify-center rounded-xl border border-orange-500/25 bg-orange-500/10 text-orange-400 transition-all duration-300 group-hover:border-orange-500/60 group-hover:bg-orange-500/20 group-hover:shadow-[0_10px_30px_-12px_rgba(249,115,22,0.7)]">
+                <span className="inline-flex size-12 items-center justify-center rounded-xl border border-indigo-500/25 bg-indigo-500/10 text-indigo-400 transition-all duration-300 group-hover:border-indigo-500/60 group-hover:bg-indigo-500/20 group-hover:shadow-[0_10px_30px_-12px_rgba(91,108,255,0.7)]">
                   <svg
                     width="22"
                     height="22"
@@ -86,7 +86,7 @@ export function Services({ lang }: { lang: Lang }) {
                 <h3 className="mt-5 text-lg font-semibold text-slate-100">{s.title}</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-slate-400">{s.text}</p>
                 {"link" in s && s.link && (
-                  <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs text-orange-400 transition-all group-hover:gap-2.5">
+                  <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs text-indigo-400 transition-all group-hover:gap-2.5">
                     {s.link.label}
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M12 5l7 7-7 7" />
@@ -97,7 +97,7 @@ export function Services({ lang }: { lang: Lang }) {
             );
 
             const className =
-              "group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-nsat-slate/70 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-orange-500/40 hover:bg-nsat-slate";
+              "group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-nsat-slate/70 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-indigo-500/40 hover:bg-nsat-slate";
 
             return (
               <Item key={s.title}>
@@ -112,7 +112,7 @@ export function Services({ lang }: { lang: Lang }) {
                     <span
                       aria-hidden
                       className="pointer-events-none absolute -top-24 -right-24 size-48 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
-                      style={{ background: "radial-gradient(circle, rgba(249,115,22,0.35), transparent 70%)" }}
+                      style={{ background: "radial-gradient(circle, rgba(91,108,255,0.35), transparent 70%)" }}
                     />
                   </Link>
                 ) : (
@@ -121,7 +121,7 @@ export function Services({ lang }: { lang: Lang }) {
                     <span
                       aria-hidden
                       className="pointer-events-none absolute -top-24 -right-24 size-48 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
-                      style={{ background: "radial-gradient(circle, rgba(249,115,22,0.35), transparent 70%)" }}
+                      style={{ background: "radial-gradient(circle, rgba(91,108,255,0.35), transparent 70%)" }}
                     />
                   </div>
                 )}

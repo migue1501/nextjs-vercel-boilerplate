@@ -42,17 +42,17 @@ export default async function Privacy({ params }: { params: Params }) {
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 -z-10 h-72"
-        style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(249,115,22,0.16), transparent 70%)" }}
+        style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(91,108,255,0.16), transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-3xl px-5 sm:px-6">
         {/* breadcrumb */}
         <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-slate-500">
-          <Link href={l === "es" ? "/" : `/${l}`} className="transition-colors hover:text-orange-400">
+          <Link href={l === "es" ? "/" : `/${l}`} className="transition-colors hover:text-indigo-400">
             ~/nsat
           </Link>
           <span className="mx-2 text-slate-700">/</span>
-          <span className="text-orange-400">privacidad.md</span>
+          <span className="text-indigo-400">privacidad.md</span>
         </nav>
 
         <Reveal>
@@ -61,7 +61,7 @@ export default async function Privacy({ params }: { params: Params }) {
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-slate-400">{t.lead}</p>
 
-          <div className="mt-6 rounded-2xl border border-orange-500/25 bg-orange-500/[0.07] p-5">
+          <div className="mt-6 rounded-2xl border border-indigo-500/25 bg-indigo-500/[0.07] p-5">
             <p className="text-sm leading-relaxed text-slate-300">{t.intro}</p>
           </div>
         </Reveal>
@@ -72,7 +72,7 @@ export default async function Privacy({ params }: { params: Params }) {
             aria-label="Índice"
             className="mt-10 rounded-2xl border border-white/10 bg-nsat-slate/60 p-5"
           >
-            <p className="font-mono text-[11px] tracking-[0.18em] text-orange-500 uppercase">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
               {/* index */}
               {l === "es" ? "índice" : "index"}
             </p>
@@ -81,7 +81,7 @@ export default async function Privacy({ params }: { params: Params }) {
                 <li key={s.title}>
                   <a
                     href={`#s-${i}`}
-                    className="flex items-baseline gap-2.5 text-sm text-slate-400 transition-colors hover:text-orange-400"
+                    className="flex items-baseline gap-2.5 text-sm text-slate-400 transition-colors hover:text-indigo-400"
                   >
                     <span className="font-mono text-[11px] text-slate-600">
                       {String(i + 1).padStart(2, "0")}
@@ -100,10 +100,10 @@ export default async function Privacy({ params }: { params: Params }) {
             <Reveal key={s.title} delay={0.03}>
               <section
                 id={`s-${i}`}
-                className="scroll-mt-28 rounded-2xl border border-white/10 bg-nsat-slate/50 p-6 transition-colors hover:border-orange-500/25 sm:p-7"
+                className="scroll-mt-28 rounded-2xl border border-white/10 bg-nsat-slate/50 p-6 transition-colors hover:border-indigo-500/25 sm:p-7"
               >
                 <div className="flex items-baseline gap-3">
-                  <span className="font-mono text-xs text-orange-500">
+                  <span className="font-mono text-xs text-indigo-500">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h2 className="text-lg font-semibold text-slate-100 sm:text-xl">{s.title}</h2>
@@ -123,20 +123,20 @@ export default async function Privacy({ params }: { params: Params }) {
         {/* contact block */}
         <Reveal>
           <div className="mt-10 rounded-2xl border border-white/10 bg-nsat-slate/60 p-6 sm:p-7">
-            <p className="font-mono text-[11px] tracking-[0.18em] text-orange-500 uppercase">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-indigo-500 uppercase">
               {l === "es" ? "contacto" : "contact"}
             </p>
             <address className="mt-4 space-y-2 not-italic text-sm text-slate-400">
               <p>{SITE.address}</p>
               <p>
-                <a href={SITE.phoneHref} className="font-mono text-slate-200 transition-colors hover:text-orange-400">
+                <a href={SITE.phoneHref} className="font-mono text-slate-200 transition-colors hover:text-indigo-400">
                   {SITE.phone}
                 </a>
               </p>
               <p>
                 <a
                   href={`mailto:${SITE.email}?subject=${encodeURIComponent(l === "es" ? "Privacidad" : "Privacy")}`}
-                  className="font-mono break-all text-slate-200 transition-colors hover:text-orange-400"
+                  className="font-mono break-all text-slate-200 transition-colors hover:text-indigo-400"
                 >
                   {SITE.email}
                 </a>
@@ -150,7 +150,7 @@ export default async function Privacy({ params }: { params: Params }) {
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               href={l === "es" ? "/" : `/${l}`}
-              className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full bg-indigo-500 px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M19 12H5M12 19l-7-7 7-7" />
@@ -161,7 +161,7 @@ export default async function Privacy({ params }: { params: Params }) {
               href={`${SITE.mainSite}/politica-de-privacidad/`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-orange-500/50 focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-indigo-500/50 focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none"
             >
               {l === "es" ? "Versión del sitio principal" : "Main site version"}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>

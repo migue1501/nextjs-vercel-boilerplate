@@ -96,7 +96,7 @@ export function Terminal({ lang }: { lang: Lang }) {
         className="pointer-events-none absolute -inset-6 -z-10 rounded-[32px] opacity-70 blur-2xl"
         style={{
           background:
-            "radial-gradient(60% 60% at 50% 40%, rgba(249,115,22,0.38), transparent 70%)",
+            "radial-gradient(60% 60% at 50% 40%, rgba(91,108,255,0.38), transparent 70%)",
         }}
       />
 
@@ -125,7 +125,7 @@ export function Terminal({ lang }: { lang: Lang }) {
                 <div className="flex flex-wrap items-baseline gap-x-2 break-words">
                   <span className="text-[#22c55e]">➜</span>
                   <span className="text-sky-400">~/nsat</span>
-                  <span className="text-orange-400">{l.prompt}</span>
+                  <span className="text-indigo-400">{l.prompt}</span>
                   <span className="text-slate-200">
                     {l.cmd.slice(0, typed)}
                     {typed < l.cmd.length && <i className="caret not-italic" />}

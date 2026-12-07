@@ -6,7 +6,7 @@ import { Reveal, Stagger, Item } from "@/components/motion/reveal";
 import { IMAGES, getCopy, type Lang } from "@/lib/content";
 
 const CHECK = (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0 text-orange-400" aria-hidden>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0 text-indigo-400" aria-hidden>
     <path d="m5 13 4 4L19 7" />
   </svg>
 );
@@ -24,7 +24,7 @@ export function Why({ lang }: { lang: Lang }) {
             <div
               aria-hidden
               className="absolute -inset-5 -z-10 rounded-[30px] opacity-70 blur-2xl"
-              style={{ background: "radial-gradient(60% 60% at 30% 30%, rgba(249,115,22,0.3), transparent 70%)" }}
+              style={{ background: "radial-gradient(60% 60% at 30% 30%, rgba(91,108,255,0.3), transparent 70%)" }}
             />
             <div className="relative overflow-hidden rounded-3xl border border-white/10">
               <Image
@@ -52,7 +52,7 @@ export function Why({ lang }: { lang: Lang }) {
 
         {/* copy */ }
         <div className="order-1 lg:order-2">
-          <p className="font-mono text-xs tracking-[0.2em] text-orange-500 uppercase">
+          <p className="font-mono text-xs tracking-[0.2em] text-indigo-500 uppercase">
             {t.why.kicker}
           </p>
           <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
@@ -65,9 +65,9 @@ export function Why({ lang }: { lang: Lang }) {
           <Stagger className="mt-10 grid gap-4 sm:grid-cols-2">
             {t.why.items.map((w) => (
               <Item key={w.title}>
-                <div className="h-full rounded-2xl border border-white/10 bg-nsat-slate/60 p-5 transition-colors duration-300 hover:border-orange-500/35">
+                <div className="h-full rounded-2xl border border-white/10 bg-nsat-slate/60 p-5 transition-colors duration-300 hover:border-indigo-500/35">
                   <div className="flex items-start gap-2.5">
-                    <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-md bg-orange-500/15 text-orange-400">
+                    <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-md bg-indigo-500/15 text-indigo-400">
                       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                         <path d="m5 13 4 4L19 7" />
                       </svg>
@@ -94,7 +94,7 @@ export function Why({ lang }: { lang: Lang }) {
               { k: t.about.valoresTitle, v: t.about.valores },
             ].map((row) => (
               <div key={row.k} className="flex gap-4 px-5 py-4">
-                <span className="w-20 shrink-0 font-mono text-[11px] tracking-wider text-orange-400 uppercase">
+                <span className="w-20 shrink-0 font-mono text-[11px] tracking-wider text-indigo-400 uppercase">
                   {row.k}
                 </span>
                 <span className="text-sm leading-relaxed text-slate-400">{row.v}</span>

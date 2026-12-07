@@ -5,9 +5,9 @@
 @custom-variant dark (&:is(.dark *));
 
 /* ------------------------------------------------------------------ */
-/*  NSAT palette                                                       */
-/*  accent  #f97316 / #ea580c   backgrounds #0f172a / #090e19 / #020617 */
-/*  whatsapp #25d366                                                */
+/*  Nortec Software House — plantilla "software"                     */
+/*  Paleta: índigo + cian suave | tema OSCURO (tech)                  */
+/*  primary: #5b6cff | accent: #38d9c0 | bg: #0f1220                 */
 /* ------------------------------------------------------------------ */
 @theme inline {
   --color-background: var(--background);
@@ -45,12 +45,12 @@
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
 
-  --color-nsat-orange: #f97316;
-  --color-nsat-orange-dark: #ea580c;
-  --color-nsat-ink: #020617;
-  --color-nsat-deep: #090e19;
-  --color-nsat-slate: #0f172a;
-  --color-nsat-wa: #25d366;
+  --color-indigo-500: #5b6cff;
+  --color-indigo-400: #818cf8;
+  --color-indigo-300: #a5b4fc;
+  --color-indigo-600: #4f46e5;
+  --color-cyan-400: #38d9c0;
+  --color-cyan-500: #22d3ee;
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -62,38 +62,38 @@
 }
 
 :root {
-  --background: #090e19;
-  --foreground: #e2e8f0;
-  --card: #0f172a;
-  --card-foreground: #e2e8f0;
-  --popover: #0f172a;
-  --popover-foreground: #e2e8f0;
-  --primary: #f97316;
+  --background: #0f1220;
+  --foreground: #e6e9f5;
+  --card: #181c31;
+  --card-foreground: #e6e9f5;
+  --popover: #0f1220;
+  --popover-foreground: #e6e9f5;
+  --primary: #5b6cff;
   --primary-foreground: #0b1220;
-  --secondary: #1e293b;
-  --secondary-foreground: #e2e8f0;
-  --muted: #131c30;
-  --muted-foreground: #94a3b8;
-  --accent: #1e293b;
-  --accent-foreground: #fdba74;
+  --secondary: #131728;
+  --secondary-foreground: #e6e9f5;
+  --muted: #1d1610;
+  --muted-foreground: #9aa2c4;
+  --accent: #38d9c0;
+  --accent-foreground: #06322b;
   --destructive: #f87171;
-  --border: rgba(148, 163, 184, 0.16);
-  --input: rgba(148, 163, 184, 0.22);
-  --ring: #f97316;
-  --chart-1: #f97316;
-  --chart-2: #22c55e;
-  --chart-3: #38bdf8;
-  --chart-4: #a78bfa;
-  --chart-5: #f472b6;
-  --radius: 0.75rem;
-  --sidebar: #0f172a;
-  --sidebar-foreground: #e2e8f0;
-  --sidebar-primary: #f97316;
+  --border: #262b46;
+  --input: #262b46;
+  --ring: #5b6cff;
+  --chart-1: #5b6cff;
+  --chart-2: #38d9c0;
+  --chart-3: #9aa2c4;
+  --chart-4: #a8b5a0;
+  --chart-5: #c07a55;
+  --radius: 0.875rem;
+  --sidebar: #0f1220;
+  --sidebar-foreground: #e6e9f5;
+  --sidebar-primary: #5b6cff;
   --sidebar-primary-foreground: #0b1220;
-  --sidebar-accent: #1e293b;
-  --sidebar-accent-foreground: #e2e8f0;
-  --sidebar-border: rgba(148, 163, 184, 0.16);
-  --sidebar-ring: #f97316;
+  --sidebar-accent: #38d9c0;
+  --sidebar-accent-foreground: #e6e9f5;
+  --sidebar-border: #262b46;
+  --sidebar-ring: #5b6cff;
 }
 
 @layer base {
@@ -109,14 +109,14 @@
     overflow-x: hidden;
   }
   ::selection {
-    background: rgba(249, 115, 22, 0.32);
+    background: rgba(91, 108, 255, 0.32);
     color: #fff;
   }
 }
 
 /* ---------------------------- utilities ---------------------------- */
 @utility text-gradient {
-  background-image: linear-gradient(100deg, #fdba74 0%, #f97316 42%, #ea580c 100%);
+  background-image: linear-gradient(100deg, #a8b5a0 0%, #5b6cff 42%, #38d9c0 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -130,18 +130,18 @@
 
 /* dotted grid backdrop used behind hero + section headers */
 .grid-dots {
-  background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(91, 108, 255, 0.16) 1px, transparent 1px);
   background-size: 26px 26px;
   mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, #000 35%, transparent 78%);
   -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, #000 35%, transparent 78%);
 }
 
 .hairline {
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(91, 108, 255, 0.14);
 }
 
 .glow-orange {
-  box-shadow: 0 12px 40px -12px rgba(249, 115, 22, 0.55);
+  box-shadow: 0 12px 40px -12px rgba(91, 108, 255, 0.55);
 }
 
 /* ------------------------------ marquee ---------------------------- */
@@ -163,7 +163,7 @@
   display: inline-block;
   width: 0.58em;
   height: 1.1em;
-  background: #f97316;
+  background: #5b6cff;
   vertical-align: -0.16em;
   animation: nsat-blink 1.05s steps(1) infinite;
 }
@@ -184,7 +184,7 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  border: 2px solid #f97316;
+  border: 2px solid #5b6cff;
   animation: nsat-pulse-ring 2.4s ease-out infinite;
 }
 

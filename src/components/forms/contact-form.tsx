@@ -34,7 +34,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
   };
 
   const field =
-    "w-full rounded-xl border border-white/12 bg-[#020617]/70 px-4 py-3.5 text-sm text-slate-100 placeholder:text-slate-600 transition-all outline-none focus:border-orange-500/70 focus:ring-2 focus:ring-orange-500/25";
+    "w-full rounded-xl border border-white/12 bg-[#020617]/70 px-4 py-3.5 text-sm text-slate-100 placeholder:text-slate-600 transition-all outline-none focus:border-indigo-500/70 focus:ring-2 focus:ring-indigo-500/25";
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
@@ -66,7 +66,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="glow-orange inline-flex w-full items-center justify-center gap-2 rounded-full bg-orange-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+        className="glow-orange inline-flex w-full items-center justify-center gap-2 rounded-full bg-indigo-500 px-7 py-4 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 hover:shadow-[0_18px_46px_-14px_rgba(91,108,255,0.9)] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020617] focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
       >
         {isSubmitting ? t.sending : t.submit}
         {!isSubmitting && (
@@ -90,3 +90,4 @@ export function ContactForm({ lang }: { lang: Lang }) {
     </form>
   );
 }
+

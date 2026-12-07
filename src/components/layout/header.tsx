@@ -81,7 +81,7 @@ export function Header({ lang }: { lang: Lang }) {
             <Link
               key={n.key}
               href={n.href}
-              className="relative rounded-lg px-3 py-2 text-[13.5px] text-slate-300 transition-colors hover:text-orange-400 focus-visible:ring-2 focus-visible:ring-orange-500/60 focus-visible:outline-none"
+              className="relative rounded-lg px-3 py-2 text-[13.5px] text-slate-300 transition-colors hover:text-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-500/60 focus-visible:outline-none"
             >
               {t.nav[n.key]}
             </Link>
@@ -93,7 +93,7 @@ export function Header({ lang }: { lang: Lang }) {
           <Link
             href={other === "es" ? "/" : `/${other}`}
             hrefLang={other}
-            className="flex size-9 items-center justify-center rounded-lg border border-white/14 font-mono text-[11.5px] font-bold text-slate-300 transition-all hover:border-orange-500/60 hover:text-orange-400 focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none"
+            className="flex size-9 items-center justify-center rounded-lg border border-white/14 font-mono text-[11.5px] font-bold text-slate-300 transition-all hover:border-indigo-500/60 hover:text-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none"
             aria-label={t.nav.langLabel}
             title={t.nav.langLabel}
           >
@@ -102,7 +102,7 @@ export function Header({ lang }: { lang: Lang }) {
 
           <Link
             href="#contacto"
-            className="hidden rounded-full bg-orange-500 px-5 py-2.5 text-[13.5px] font-semibold text-[#0b1220] transition-all hover:bg-orange-400 hover:shadow-[0_12px_30px_-12px_rgba(249,115,22,0.9)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none sm:inline-flex"
+            className="hidden rounded-full bg-indigo-500 px-5 py-2.5 text-[13.5px] font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 hover:shadow-[0_12px_30px_-12px_rgba(91,108,255,0.9)] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none sm:inline-flex"
           >
             {t.nav.cta}
           </Link>
@@ -113,7 +113,7 @@ export function Header({ lang }: { lang: Lang }) {
             onClick={() => setOpen((o) => !o)}
             aria-label={open ? t.nav.close : t.nav.menu}
             aria-expanded={open}
-            className="flex size-9 items-center justify-center rounded-lg border border-white/14 text-slate-200 transition-colors hover:border-orange-500/50 focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none lg:hidden"
+            className="flex size-9 items-center justify-center rounded-lg border border-white/14 text-slate-200 transition-colors hover:border-indigo-500/50 focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none lg:hidden"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
               {open ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -143,7 +143,7 @@ export function Header({ lang }: { lang: Lang }) {
                   <Link
                     href={n.href}
                     onClick={() => setOpen(false)}
-                    className="flex items-center justify-between rounded-xl px-3 py-3 text-[15px] text-slate-200 transition-colors hover:bg-white/[0.05] hover:text-orange-400"
+                    className="flex items-center justify-between rounded-xl px-3 py-3 text-[15px] text-slate-200 transition-colors hover:bg-white/[0.05] hover:text-indigo-400"
                   >
                     {t.nav[n.key]}
                     <span className="font-mono text-xs text-slate-600">
@@ -161,7 +161,7 @@ export function Header({ lang }: { lang: Lang }) {
                 <Link
                   href="#contacto"
                   onClick={() => setOpen(false)}
-                  className="rounded-full bg-orange-500 px-5 py-3 text-center text-sm font-semibold text-[#0b1220]"
+                  className="rounded-full bg-indigo-500 px-5 py-3 text-center text-sm font-semibold text-[#0b1220]"
                 >
                   {t.nav.cta}
                 </Link>

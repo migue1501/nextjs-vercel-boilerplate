@@ -53,16 +53,16 @@ export default async function PromoPage({ params }: { params: Params }) {
         <div
           aria-hidden
           className="absolute inset-x-0 top-0 -z-10 h-72"
-          style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(249,115,22,0.16), transparent 70%)" }}
+          style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(91,108,255,0.16), transparent 70%)" }}
         />
         <div className="relative mx-auto max-w-3xl px-5 sm:px-6">
           <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-slate-500">
-            <Link href={homeHref} className="transition-colors hover:text-orange-400">~/nsat</Link>
+            <Link href={homeHref} className="transition-colors hover:text-indigo-400">~/nsat</Link>
             <span className="mx-2 text-slate-700">/</span>
-            <span className="text-orange-400">promo</span>
+            <span className="text-indigo-400">promo</span>
           </nav>
           <Reveal>
-            <p className="mt-8 inline-flex rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-1.5 font-mono text-xs tracking-[0.16em] text-orange-300 uppercase">
+            <p className="mt-8 inline-flex rounded-full border border-indigo-500/30 bg-indigo-500/10 px-4 py-1.5 font-mono text-xs tracking-[0.16em] text-indigo-300 uppercase">
               {c.badge}
             </p>
             <h1 className="mt-5 text-[clamp(2rem,5vw,3.25rem)] leading-[1.05] font-bold tracking-tight text-slate-100">
@@ -74,13 +74,13 @@ export default async function PromoPage({ params }: { params: Params }) {
                 href={wa}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-7 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none"
+                className="inline-flex items-center gap-2 rounded-full bg-indigo-500 px-7 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none"
               >
                 {c.disabledCta} <span aria-hidden>→</span>
               </a>
               <Link
                 href={homeHref}
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-7 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-orange-500/50"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-7 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-indigo-500/50"
               >
                 {l === "es" ? "Ir al inicio" : "Go to home"}
               </Link>
@@ -100,19 +100,19 @@ export default async function PromoPage({ params }: { params: Params }) {
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 -z-10 h-[420px]"
-        style={{ background: "radial-gradient(70% 100% at 50% 0%, rgba(249,115,22,0.20), transparent 70%)" }}
+        style={{ background: "radial-gradient(70% 100% at 50% 0%, rgba(91,108,255,0.20), transparent 70%)" }}
       />
 
       <div className="relative mx-auto max-w-6xl px-5 sm:px-6">
         <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-slate-500">
-          <Link href={homeHref} className="transition-colors hover:text-orange-400">~/nsat</Link>
+          <Link href={homeHref} className="transition-colors hover:text-indigo-400">~/nsat</Link>
           <span className="mx-2 text-slate-700">/</span>
-          <span className="text-orange-400">promo</span>
+          <span className="text-indigo-400">promo</span>
         </nav>
 
         <div className="mt-8 grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
           <Reveal>
-            <p className="inline-flex rounded-full border border-orange-500/35 bg-orange-500/10 px-4 py-1.5 font-mono text-xs tracking-[0.16em] text-orange-300 uppercase">
+            <p className="inline-flex rounded-full border border-indigo-500/35 bg-indigo-500/10 px-4 py-1.5 font-mono text-xs tracking-[0.16em] text-indigo-300 uppercase">
               {c.badge} · {l === "es" ? "todo diciembre 2026" : "all December 2026"}
             </p>
             <h1 className="mt-5 text-[clamp(2.2rem,5.2vw,3.8rem)] leading-[1.04] font-bold tracking-tight text-slate-100">
@@ -120,12 +120,12 @@ export default async function PromoPage({ params }: { params: Params }) {
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-400 sm:text-xl">{c.subtitle}</p>
 
-            <div className="mt-8 flex flex-wrap items-end gap-4 rounded-2xl border border-orange-500/25 bg-white/[0.03] p-5 sm:p-6">
+            <div className="mt-8 flex flex-wrap items-end gap-4 rounded-2xl border border-indigo-500/25 bg-white/[0.03] p-5 sm:p-6">
               <div>
                 <p className="font-mono text-xs tracking-widest text-slate-500 uppercase">{l === "es" ? "Landing Express" : "Landing Express"}</p>
                 <div className="mt-1 flex items-baseline gap-3">
                   <span className="font-mono text-lg text-slate-500 line-through">{promoConfig.prices.landingPromoOld}</span>
-                  <span className="text-5xl font-bold tracking-tight text-orange-400 sm:text-6xl">{promoConfig.prices.landingPromo}</span>
+                  <span className="text-5xl font-bold tracking-tight text-indigo-400 sm:text-6xl">{promoConfig.prices.landingPromo}</span>
                   <span className="text-sm text-slate-400">USD</span>
                 </div>
                 <p className="mt-2 text-sm text-slate-400">
@@ -139,7 +139,7 @@ export default async function PromoPage({ params }: { params: Params }) {
                   href={wa}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-7 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 glow-orange focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:outline-none"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-indigo-500 px-7 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 glow-orange focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:outline-none"
                 >
                   {c.cta} <span aria-hidden>→</span>
                 </a>
@@ -150,7 +150,7 @@ export default async function PromoPage({ params }: { params: Params }) {
             <Stagger className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {c.highlights.map((h) => (
                 <Item key={h.label} className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-center">
-                  <p className="text-xl font-bold text-orange-400 sm:text-2xl">{h.value}</p>
+                  <p className="text-xl font-bold text-indigo-400 sm:text-2xl">{h.value}</p>
                   <p className="mt-1 font-mono text-[11px] tracking-wide text-slate-500 uppercase">{h.label}</p>
                 </Item>
               ))}
@@ -172,12 +172,12 @@ export default async function PromoPage({ params }: { params: Params }) {
               </section>
             </Reveal>
             <Reveal delay={0.08}>
-              <section className="rounded-2xl border border-orange-500/20 bg-orange-500/[0.06] p-6 sm:p-7">
+              <section className="rounded-2xl border border-indigo-500/20 bg-indigo-500/[0.06] p-6 sm:p-7">
                 <h2 className="text-lg font-semibold text-slate-100">{c.termsTitle}</h2>
                 <ul className="mt-4 space-y-2.5">
                   {c.terms.map((item) => (
                     <li key={item} className="flex items-start gap-2.5 text-sm leading-relaxed text-slate-300">
-                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-orange-400" />
+                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-indigo-400" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -192,7 +192,7 @@ export default async function PromoPage({ params }: { params: Params }) {
                     WhatsApp {promoConfig.whatsappDisplay}
                   </a>
                   <span className="text-slate-700">·</span>
-                  <a href={`mailto:${promoConfig.email}`} className="text-slate-300 transition-colors hover:text-orange-400">
+                  <a href={`mailto:${promoConfig.email}`} className="text-slate-300 transition-colors hover:text-indigo-400">
                     {promoConfig.email}
                   </a>
                 </div>
@@ -203,10 +203,10 @@ export default async function PromoPage({ params }: { params: Params }) {
 
         <Reveal delay={0.12}>
           <div className="mt-12 flex flex-wrap items-center gap-4 border-t border-white/10 pt-8">
-            <Link href={`${homeHref}#precios`} className="text-sm text-slate-400 transition-colors hover:text-orange-400">
+            <Link href={`${homeHref}#precios`} className="text-sm text-slate-400 transition-colors hover:text-indigo-400">
               {l === "es" ? "← Ver todos los precios" : "← See all pricing"}
             </Link>
-            <Link href={`${homeHref}#contacto`} className="text-sm text-slate-400 transition-colors hover:text-orange-400">
+            <Link href={`${homeHref}#contacto`} className="text-sm text-slate-400 transition-colors hover:text-indigo-400">
               {t.nav.contacto}
             </Link>
           </div>

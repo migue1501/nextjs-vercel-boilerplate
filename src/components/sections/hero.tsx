@@ -45,7 +45,7 @@ export function Hero({ lang }: { lang: Lang }) {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(75% 65% at 12% 8%, rgba(249,115,22,0.22), transparent 60%)," +
+            "radial-gradient(75% 65% at 12% 8%, rgba(91,108,255,0.22), transparent 60%)," +
             "radial-gradient(60% 60% at 92% 82%, rgba(56,189,248,0.12), transparent 65%)," +
             "linear-gradient(180deg, rgba(2,6,23,0.72) 0%, rgba(9,14,25,0.94) 78%, #090e19 100%)",
         }}
@@ -59,11 +59,11 @@ export function Hero({ lang }: { lang: Lang }) {
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 rounded-full border border-orange-500/35 bg-orange-500/10 px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wider text-orange-300 uppercase sm:text-xs"
+            className="inline-flex items-center gap-2 rounded-full border border-indigo-500/35 bg-indigo-500/10 px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wider text-indigo-300 uppercase sm:text-xs"
           >
             <span className="relative flex size-1.5">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-orange-400 opacity-75" />
-              <span className="relative inline-flex size-1.5 rounded-full bg-orange-500" />
+              <span className="absolute inline-flex size-full animate-ping rounded-full bg-indigo-400 opacity-75" />
+              <span className="relative inline-flex size-1.5 rounded-full bg-indigo-500" />
             </span>
             {t.hero.badge}
           </motion.span>
@@ -97,7 +97,7 @@ export function Hero({ lang }: { lang: Lang }) {
           >
             <Link
               href="#contacto"
-              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-orange-400 hover:shadow-[0_18px_46px_-14px_rgba(249,115,22,0.85)] focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#090e19] focus-visible:outline-none"
+              className="glow-orange group relative inline-flex items-center gap-2 rounded-full bg-indigo-500 px-6 py-3.5 text-sm font-semibold text-[#0b1220] transition-all hover:bg-indigo-400 hover:shadow-[0_18px_46px_-14px_rgba(91,108,255,0.85)] focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1220] focus-visible:outline-none"
             >
               {t.hero.ctaPrimary}
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-0.5">
@@ -109,7 +109,7 @@ export function Hero({ lang }: { lang: Lang }) {
               href={`${SITE.portfolio}/${lang}/portafolio`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/[0.05] px-6 py-3.5 text-sm font-semibold text-slate-100 backdrop-blur transition-all hover:border-orange-500/50 hover:bg-white/[0.1] focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/[0.05] px-6 py-3.5 text-sm font-semibold text-slate-100 backdrop-blur transition-all hover:border-indigo-500/50 hover:bg-white/[0.1] focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none"
             >
               {t.hero.ctaSecondary}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -141,7 +141,7 @@ export function Hero({ lang }: { lang: Lang }) {
               <div key={i}>
                 <dt className="sr-only">{s.label}</dt>
                 <dd>
-                  <span className="block font-mono text-2xl font-bold text-orange-400 sm:text-[1.7rem]">
+                  <span className="block font-mono text-2xl font-bold text-indigo-400 sm:text-[1.7rem]">
                     {s.value}
                   </span>
                   <span className="mt-1 block text-[11.5px] leading-tight text-slate-500 sm:text-xs">
@@ -170,7 +170,7 @@ export function Hero({ lang }: { lang: Lang }) {
         <span className="font-mono text-[10px] tracking-[0.25em] text-slate-600 uppercase">
           {t.hero.scroll}
         </span>
-        <span className="h-9 w-px bg-gradient-to-b from-orange-500/70 to-transparent" />
+        <span className="h-9 w-px bg-gradient-to-b from-indigo-500/70 to-transparent" />
       </motion.div>
     </section>
   );

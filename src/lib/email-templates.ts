@@ -67,7 +67,7 @@ function shell(preheader: string, body: string): string {
     <tr><td align="center">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#0F172A;border:1px solid #1E293B;border-radius:16px;overflow:hidden;">
         <tr><td style="padding:22px 26px;border-bottom:1px solid #1E293B;">
-          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#F97316;margin-right:10px;"></span>
+          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#5b6cff;margin-right:10px;"></span>
           <strong style="color:#FFFFFF;font-size:16px;letter-spacing:.3px;">NSAT Computers</strong>
           <div style="color:#94A3B8;font-size:12px;margin-top:4px;">${escapeHtml(SITE.url)}</div>
         </td></tr>
@@ -85,7 +85,7 @@ function shell(preheader: string, body: string): string {
 
 function field(label: string, value: string): string {
   return `<div style="margin:0 0 14px;">
-    <div style="color:#F97316;font-size:11px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;margin-bottom:4px;">${escapeHtml(label)}</div>
+    <div style="color:#5b6cff;font-size:11px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;margin-bottom:4px;">${escapeHtml(label)}</div>
     <div style="color:#E2E8F0;font-size:14px;line-height:1.6;white-space:pre-wrap;">${escapeHtml(value)}</div>
   </div>`;
 }
@@ -116,13 +116,13 @@ export function contactAcknowledgementHtml(data: ContactEmailData): string {
   const body = `
     <h1 style="margin:0 0 12px;color:#FFFFFF;font-size:21px;line-height:1.35;">${escapeHtml(c.thanks.replace("{name}", data.name))}</h1>
     <p style="margin:0 0 20px;color:#CBD5E1;font-size:14px;line-height:1.7;">${escapeHtml(c.confirm)}</p>
-    <div style="background:#111C31;border-left:3px solid #F97316;border-radius:0 10px 10px 0;padding:16px 18px;margin-bottom:20px;">
-      <div style="color:#F97316;font-size:11px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;margin-bottom:6px;">${escapeHtml(c.summary)}</div>
+    <div style="background:#111C31;border-left:3px solid #5b6cff;border-radius:0 10px 10px 0;padding:16px 18px;margin-bottom:20px;">
+      <div style="color:#5b6cff;font-size:11px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;margin-bottom:6px;">${escapeHtml(c.summary)}</div>
       <div style="color:#E2E8F0;font-size:14px;line-height:1.6;white-space:pre-wrap;">${escapeHtml(data.message)}</div>
     </div>
     <p style="margin:0 0 10px;color:#CBD5E1;font-size:14px;line-height:1.7;">${escapeHtml(c.respond)}</p>
     <p style="margin:0;color:#94A3B8;font-size:12px;line-height:1.6;">${escapeHtml(c.hours)}</p>
-    <p style="margin:24px 0 0;color:#F97316;font-size:13px;font-weight:bold;">${escapeHtml(c.signature)}</p>`;
+    <p style="margin:24px 0 0;color:#5b6cff;font-size:13px;font-weight:bold;">${escapeHtml(c.signature)}</p>`;
 
   return shell(c.thanks.replace("{name}", data.name), body);
 }
