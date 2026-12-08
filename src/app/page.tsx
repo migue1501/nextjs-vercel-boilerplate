@@ -18,7 +18,7 @@ export const instant = false;
 export default function Home() {
   return (
     <>
-      <Header lang="es" />
+      <Header lang="es" topDark />
       <main>
         <Hero lang="es" />
         <Marquee lang="es" />

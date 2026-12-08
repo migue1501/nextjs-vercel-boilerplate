@@ -96,7 +96,7 @@ export function Terminal({ lang }: { lang: Lang }) {
         className="pointer-events-none absolute -inset-6 -z-10 rounded-[32px] opacity-70 blur-2xl"
         style={{
           background:
-            "radial-gradient(60% 60% at 50% 40%, rgba(249,115,22,0.35), transparent 70%)",
+            "radial-gradient(60% 60% at 50% 40%, rgba(91,108,255,0.38), transparent 70%)",
         }}
       />
 

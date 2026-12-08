@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -79,25 +79,25 @@ export function PromoPopup() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reduce ? { opacity: 1 } : { opacity: 0, y: 10, scale: 0.98 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="relative w-full max-w-lg overflow-hidden rounded-2xl border border-[#f97316]/30 bg-[#0f172a]/98 p-6 shadow-[0_32px_80px_-24px_rgba(0,0,0,0.95)] sm:p-7"
+            className="relative w-full max-w-lg overflow-hidden rounded-2xl border border-[#6366f1]/30 bg-[#0f172a]/98 p-6 shadow-[0_32px_80px_-24px_rgba(0,0,0,0.95)] sm:p-7"
           >
             <div
               aria-hidden
               className="pointer-events-none absolute inset-x-0 top-0 h-28"
-              style={{ background: "radial-gradient(70% 100% at 50% 0%, rgba(249,115,22,0.22), transparent 70%)" }}
+              style={{ background: "radial-gradient(70% 100% at 50% 0%, rgba(99,102,241,0.22), transparent 70%)" }}
             />
             <button
               type="button"
               onClick={dismiss}
               aria-label={c.close}
-              className="absolute right-3 top-3 inline-flex size-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-slate-300 transition-colors hover:border-[#f97316]/50 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f97316]"
+              className="absolute right-3 top-3 inline-flex size-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-slate-300 transition-colors hover:border-[#6366f1]/50 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366f1]"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden>
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
             </button>
 
-            <p className="relative inline-flex rounded-full border border-[#f97316]/35 bg-[#f97316]/10 px-3.5 py-1 font-mono text-[11px] tracking-[0.16em] text-[#fdba74] uppercase">
+            <p className="relative inline-flex rounded-full border border-[#6366f1]/35 bg-[#6366f1]/10 px-3.5 py-1 font-mono text-[11px] tracking-[0.16em] text-[#a5b4fc] uppercase">
               {c.badge}
             </p>
             <h2 className="relative mt-4 pr-8 text-2xl font-bold leading-tight tracking-tight text-slate-100 sm:text-[1.7rem]">
@@ -109,14 +109,14 @@ export function PromoPopup() {
               <Link
                 href={c.href}
                 onClick={dismiss}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f97316] px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-[#ea580c] glow-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f97316]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#6366f1] px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-[#4f46e5] glow-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366f1]"
               >
                 {c.cta} <span aria-hidden>→</span>
               </Link>
               <button
                 type="button"
                 onClick={dismiss}
-                className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.04] px-5 py-3 text-sm font-semibold text-slate-200 transition-all hover:border-[#f97316]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f97316]"
+                className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.04] px-5 py-3 text-sm font-semibold text-slate-200 transition-all hover:border-[#6366f1]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366f1]"
               >
                 {c.close}
               </button>
