@@ -48,17 +48,17 @@ export function Services({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
 
   return (
-    <section id="servicios" className="relative scroll-mt-24 bg-[#f1f5f9] py-20 sm:py-28">
+    <section id="servicios" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         {/* header */}
         <div className="max-w-3xl">
           <p className="font-mono text-xs tracking-[0.2em] text-[#f97316] uppercase">
             {t.services.kicker}
           </p>
-          <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
+          <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight text-white">
             {t.services.title}
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-[#64748b] sm:text-lg">
+          <p className="mt-5 text-base leading-relaxed text-[#94a3b8] sm:text-lg">
             {t.services.subtitle}
           </p>
         </div>
@@ -83,8 +83,8 @@ export function Services({ lang }: { lang: Lang }) {
                     {ICONS[s.icon]}
                   </svg>
                 </span>
-                <h3 className="mt-5 text-lg font-semibold text-[#0f172a]">{s.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#64748b]">{s.text}</p>
+                <h3 className="mt-5 text-lg font-semibold text-white">{s.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#94a3b8]">{s.text}</p>
                 {"link" in s && s.link && (
                   <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs text-[#f97316] transition-all group-hover:gap-2.5">
                     {s.link.label}
@@ -97,7 +97,7 @@ export function Services({ lang }: { lang: Lang }) {
             );
 
             const className =
-              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-[#e2e8f0] bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/40 hover:shadow-[0_18px_44px_-24px_rgba(15,23,42,0.35)]";
+              "group relative flex h-full flex-col overflow-hidden rounded-10 border border-white/10 bg-[#0f172a] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#f97316]/50 hover:shadow-[0_18px_44px_-24px_rgba(0,0,0,0.6)]";
 
             return (
               <Item key={s.title}>
@@ -130,7 +130,7 @@ export function Services({ lang }: { lang: Lang }) {
           })}
         </Stagger>
 
-        <p className="mt-8 font-mono text-[11px] text-[#64748b]">{t.services.credit}</p>
+        <p className="mt-8 font-mono text-[11px] text-[#94a3b8]">{t.services.credit}</p>
       </div>
     </section>
   );

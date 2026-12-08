@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCopy, LANGS, SITE, type Lang } from "@/lib/content";
@@ -47,7 +47,7 @@ export default async function Privacy({ params }: { params: Params }) {
 
       <div className="relative mx-auto max-w-3xl px-5 sm:px-6">
         {/* breadcrumb */}
-        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#94a3b8]">
+        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#64748b]">
           <Link href={l === "es" ? "/" : `/${l}`} className="transition-colors hover:text-[#f97316]">
             ~/nsat
           </Link>
@@ -83,7 +83,7 @@ export default async function Privacy({ params }: { params: Params }) {
                     href={`#s-${i}`}
                     className="flex items-baseline gap-2.5 text-sm text-[#64748b] transition-colors hover:text-[#f97316]"
                   >
-                    <span className="font-mono text-[11px] text-[#94a3b8]">
+                    <span className="font-mono text-[11px] text-[#64748b]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     {s.title}
@@ -141,7 +141,7 @@ export default async function Privacy({ params }: { params: Params }) {
                   {SITE.email}
                 </a>
               </p>
-              <p className="font-mono text-[12.5px] text-[#94a3b8]">{SITE.hours[l]}</p>
+              <p className="font-mono text-[12.5px] text-[#64748b]">{SITE.hours[l]}</p>
             </address>
           </div>
         </Reveal>
@@ -150,7 +150,7 @@ export default async function Privacy({ params }: { params: Params }) {
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               href={l === "es" ? "/" : `/${l}`}
-              className="inline-flex items-center gap-2 rounded-full bg-[#f97316] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#ea580c] focus-visible:ring-2 focus-visible:ring-[#f97316]/50 focus-visible:outline-none"
+              className="inline-flex items-center gap-2 rounded-full bg-[#6366f1] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4f46e5] focus-visible:ring-2 focus-visible:ring-[#6366f1]/50 focus-visible:outline-none"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M19 12H5M12 19l-7-7 7-7" />

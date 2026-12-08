@@ -7,38 +7,38 @@ export function Pricing({ lang }: { lang: Lang }) {
   const t = getCopy(lang);
 
   return (
-    <section id="precios" className="relative scroll-mt-24 bg-[#f8fafc] py-20 sm:py-28">
+    <section id="precios" className="relative scroll-mt-24 bg-[#090e19] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-xs tracking-[0.2em] text-[#f97316] uppercase">
             {t.pricing.kicker}
           </p>
-          <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight">
+          <h2 className="mt-4 text-[clamp(1.9rem,4.4vw,3.1rem)] leading-[1.06] font-bold tracking-tight text-white">
             {t.pricing.title}
           </h2>
-          <p className="mt-5 text-[#64748b] sm:text-lg">{t.pricing.subtitle}</p>
+          <p className="mt-5 text-[#94a3b8] sm:text-lg">{t.pricing.subtitle}</p>
         </div>
 
         <Stagger className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {t.pricing.plans.map((plan) => (
             <Item
               key={plan.name}
-              className={`group relative flex flex-col rounded-10 border p-6 transition-colors duration-300 sm:p-7 ${plan.highlight ? "border-[#f97316]/50 bg-gradient-to-b from-[#f97316]/10 to-white shadow-[0_0_60px_-20px_rgba(249,115,22,0.55)]" : "border-[#e2e8f0] bg-white hover:border-[#f97316]/30"}`}
+              className={`group relative flex flex-col rounded-10 border p-6 transition-colors duration-300 sm:p-7 ${plan.highlight ? "border-[#6366f1]/60 bg-gradient-to-b from-[#6366f1]/25 to-[#0f172a] shadow-[0_0_60px_-18px_rgba(99,102,241,0.8)]" : "border-white/10 bg-[#0f172a] hover:border-[#f97316]/40"}`}
             >
-              <h3 className="text-base font-semibold text-[#0f172a]">{plan.name}</h3>
+              <h3 className="text-base font-semibold text-white">{plan.name}</h3>
 
               <div className="mt-4 flex items-baseline gap-2">
-                <span className="font-mono text-sm text-[#64748b]">{plan.label}</span>
+                <span className="font-mono text-sm text-[#94a3b8]">{plan.label}</span>
                 <span className="text-4xl font-bold tracking-tight text-[#f97316]">
                   {plan.price}
                 </span>
               </div>
 
-              <p className="mt-4 text-sm leading-relaxed text-[#64748b]">{plan.text}</p>
+              <p className="mt-4 text-sm leading-relaxed text-[#94a3b8]">{plan.text}</p>
 
-              <ul className="mt-6 space-y-2.5 border-t border-[#e2e8f0] pt-6">
+              <ul className="mt-6 space-y-2.5 border-t border-white/10 pt-6">
                 {plan.features.map((f) => (
-                  <li key={f} className="flex items-start gap-2 text-sm text-[#64748b]">
+                  <li key={f} className="flex items-start gap-2 text-sm text-[#cbd5e1]">
                     <svg
                       aria-hidden
                       className="mt-0.5 size-4 shrink-0 text-[#f97316]"
@@ -66,7 +66,7 @@ export function Pricing({ lang }: { lang: Lang }) {
         </Stagger>
 
         <div className="mt-10 flex flex-col items-center gap-6 text-center">
-          <p className="max-w-2xl font-mono text-xs leading-relaxed text-[#64748b]">
+          <p className="max-w-2xl font-mono text-xs leading-relaxed text-[#94a3b8]">
             {t.pricing.note}
           </p>
           <a

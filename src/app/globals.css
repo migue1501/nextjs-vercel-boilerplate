@@ -141,6 +141,11 @@
   box-shadow: 0 12px 40px -12px rgba(249, 115, 22, 0.55);
 }
 
+/* azul de marca (segundo acento NSAT) */
+.glow-blue {
+  box-shadow: 0 12px 40px -12px rgba(99, 102, 241, 0.55);
+}
+
 /* ------------------------------ marquee ---------------------------- */
 @keyframes nsat-marquee {
   from { transform: translate3d(0, 0, 0); }

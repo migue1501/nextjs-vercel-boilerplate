@@ -86,7 +86,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
         onClick={() => (open ? setOpen(false) : openChat())}
         aria-label={open ? t.chat.close : t.chat.launch}
         aria-expanded={open}
-        className="fixed right-5 bottom-5 z-[60] flex size-14 items-center justify-center rounded-full bg-[#f97316] text-white shadow-[0_16px_40px_-12px_rgba(249,115,22,0.8)] transition-all hover:scale-105 hover:bg-[#ea580c] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+        className="fixed right-5 bottom-5 z-[60] flex size-14 items-center justify-center rounded-full bg-[#6366f1] text-white shadow-[0_16px_40px_-12px_rgba(99,102,241,0.8)] transition-all hover:scale-105 hover:bg-[#4f46e5] focus-visible:ring-2 focus-visible:ring-[#6366f1] focus-visible:outline-none"
       >
         <AnimatePresence mode="wait" initial={false}>
           {open ? (
@@ -146,12 +146,12 @@ export function ChatBot({ lang }: { lang: Lang }) {
             <button
               type="button"
               onClick={openChat}
-              className="group w-full rounded-2xl rounded-br-sm border border-white/12 bg-[#0b1220]/95 p-4 text-left shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur-xl transition-colors hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+              className="group w-full rounded-2xl rounded-br-sm border border-white/12 bg-[#0b1220]/95 p-4 text-left shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur-xl transition-colors hover:border-[#6366f1]/50 focus-visible:ring-2 focus-visible:ring-[#6366f1] focus-visible:outline-none"
             >
               <span className="flex items-start gap-3">
                 <span
                   aria-hidden
-                  className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#f97316] to-[#ea580c] text-sm font-bold text-white"
+                  className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#6366f1] to-[#4f46e5] text-sm font-bold text-white"
                 >
                   N
                 </span>
@@ -159,7 +159,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
                   <span className="block text-[13.5px] leading-snug text-slate-200">
                     {t.chat.teaser}
                   </span>
-                  <span className="mt-2 block font-mono text-[11px] tracking-wide text-[#fb923c] group-hover:text-[#fdba74]">
+                  <span className="mt-2 block font-mono text-[11px] tracking-wide text-[#fb923c] group-hover:text-[#a5b4fc]">
                     {t.chat.teaserCta}
                   </span>
                 </span>
@@ -182,10 +182,10 @@ export function ChatBot({ lang }: { lang: Lang }) {
             className="fixed right-5 bottom-22 z-[60] flex max-h-[min(34rem,calc(100dvh-7rem))] w-[min(22rem,calc(100vw-2.5rem))] flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#0b1220]/97 shadow-[0_32px_80px_-24px_rgba(0,0,0,0.95)] backdrop-blur-xl"
           >
             {/* header */}
-            <header className="flex items-center gap-3 border-b border-white/10 bg-gradient-to-r from-[#f97316]/18 to-transparent px-4 py-3.5">
+            <header className="flex items-center gap-3 border-b border-white/10 bg-gradient-to-r from-[#6366f1]/18 to-transparent px-4 py-3.5">
               <span
                 aria-hidden
-                className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#f97316] to-[#ea580c] text-sm font-bold text-white"
+                className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#6366f1] to-[#4f46e5] text-sm font-bold text-white"
               >
                 N
               </span>
@@ -211,7 +211,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
                         href={m.link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-block rounded-2xl rounded-bl-sm border border-[#f97316]/45 bg-[#f97316]/12 px-3.5 py-2.5 text-[13.5px] font-medium text-[#fdba74] transition-colors hover:bg-[#f97316]/22"
+                        className="inline-block rounded-2xl rounded-bl-sm border border-[#6366f1]/45 bg-[#6366f1]/12 px-3.5 py-2.5 text-[13.5px] font-medium text-[#a5b4fc] transition-colors hover:bg-[#6366f1]/22"
                       >
                         {m.link.label}
                       </a>
@@ -219,7 +219,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
                       <a
                         href={m.link.href}
                         onClick={() => setOpen(false)}
-                        className="inline-block rounded-2xl rounded-bl-sm border border-[#f97316]/45 bg-[#f97316]/12 px-3.5 py-2.5 text-[13.5px] font-medium text-[#fdba74] transition-colors hover:bg-[#f97316]/22"
+                        className="inline-block rounded-2xl rounded-bl-sm border border-[#6366f1]/45 bg-[#6366f1]/12 px-3.5 py-2.5 text-[13.5px] font-medium text-[#a5b4fc] transition-colors hover:bg-[#6366f1]/22"
                       >
                         {m.link.label}
                       </a>
@@ -228,7 +228,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
                     <span
                       className={`max-w-[85%] rounded-2xl px-3.5 py-2.5 text-[13.5px] leading-relaxed ${
                         m.role === "user"
-                          ? "rounded-br-sm bg-[#f97316] font-medium text-white"
+                          ? "rounded-br-sm bg-[#6366f1] font-medium text-white"
                           : "rounded-bl-sm border border-white/10 bg-white/[0.06] text-slate-200"
                       }`}
                     >
@@ -242,7 +242,7 @@ export function ChatBot({ lang }: { lang: Lang }) {
                           key={q.id}
                           type="button"
                           onClick={() => handleQuick(q.id)}
-                          className="rounded-full border border-[#f97316]/45 bg-[#f97316]/10 px-3 py-1.5 text-xs font-medium text-[#fdba74] transition-colors hover:bg-[#f97316]/22 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+                          className="rounded-full border border-[#6366f1]/45 bg-[#6366f1]/10 px-3 py-1.5 text-xs font-medium text-[#a5b4fc] transition-colors hover:bg-[#6366f1]/22 focus-visible:ring-2 focus-visible:ring-[#6366f1] focus-visible:outline-none"
                         >
                           {q.label}
                         </button>
@@ -274,12 +274,12 @@ export function ChatBot({ lang }: { lang: Lang }) {
                 onChange={(e) => setInput(e.target.value)}
                 placeholder={t.chat.placeholder}
                 aria-label={t.chat.placeholder}
-                className="min-w-0 flex-1 rounded-full border border-white/12 bg-white/[0.05] px-4 py-2.5 text-sm text-slate-200 placeholder:text-slate-500 focus:border-[#f97316]/60 focus:outline-none"
+                className="min-w-0 flex-1 rounded-full border border-white/12 bg-white/[0.05] px-4 py-2.5 text-sm text-slate-200 placeholder:text-slate-500 focus:border-[#6366f1]/60 focus:outline-none"
               />
               <button
                 type="submit"
                 aria-label={t.chat.send}
-                className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#f97316] text-white transition-colors hover:bg-[#ea580c] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+                className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#6366f1] text-white transition-colors hover:bg-[#4f46e5] focus-visible:ring-2 focus-visible:ring-[#6366f1] focus-visible:outline-none"
               >
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <path d="m5 12 14 0M13 6l6 6-6 6" />

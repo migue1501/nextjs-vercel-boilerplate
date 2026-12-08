@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { getCopy, SITE, type Lang } from "@/lib/content";
@@ -16,12 +17,23 @@ const NAV = [
   { key: "contacto", href: "#contacto" },
 ] as const;
 
-export function Header({ lang }: { lang: Lang }) {
+// `topDark` por defecto se deduce de la ruta: solo la home ("/", "/es", "/en")
+// arranca con el hero oscuro. El logo original (artwork blanco) solo se usa
+// sobre fondo oscuro; sobre fondos claros se usa la variante oscura
+// (logo-nsat-dark.png), para que no se vea como un rectangulo blanco encima.
+export function Header({ lang, topDark }: { lang: Lang; topDark?: boolean }) {
   const t = getCopy(lang);
   const other: Lang = lang === "es" ? "en" : "es";
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const reduce = useReducedMotion();
+
+  const isHomePath = pathname === "/" || pathname === "/es" || pathname === "/en";
+  const darkTop = topDark ?? isHomePath;
+  // true => el header esta sobre el hero oscuro (logo original + texto claro)
+  const onDark = darkTop && !scrolled && !open;
+  const logoSrc = onDark ? "/images/logo-nsat.png" : "/images/logo-nsat-dark.png";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -43,7 +55,9 @@ export function Header({ lang }: { lang: Lang }) {
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           scrolled || open
             ? "border-b border-[#e2e8f0] bg-[#f8fafc]/95 backdrop-blur-xl"
-            : "border-b border-transparent bg-transparent"
+            : onDark
+              ? "border-b border-white/10 bg-transparent"
+              : "border-b border-transparent bg-transparent"
         }`}
       >
         <div className="mx-auto flex w-[min(1180px,92%)] items-center justify-between gap-4 px-5 sm:px-6">
@@ -51,7 +65,7 @@ export function Header({ lang }: { lang: Lang }) {
           <Link href={lang === "es" ? "/" : `/${lang}`} className="flex items-center gap-2.5" aria-label={SITE.name}>
             <span className="flex size-14 items-center justify-center rounded-[12px]">
               <Image
-                src="/images/logo-nsat.png"
+                src={logoSrc}
                 alt="NSAT Computers"
                 width={48}
                 height={48}
@@ -61,7 +75,7 @@ export function Header({ lang }: { lang: Lang }) {
               />
             </span>
             <span className="leading-none">
-              <span className="block text-[14px] font-bold tracking-tight text-[#0f172a]">NSAT</span>
+              <span className={`block text-[14px] font-bold tracking-tight ${onDark ? "text-white" : "text-[#0f172a]"}`}>NSAT</span>
               <span className="block font-mono text-[10px] tracking-[0.18em] text-[#f97316] uppercase">
                 Computers
               </span>
@@ -74,7 +88,7 @@ export function Header({ lang }: { lang: Lang }) {
               <Link
                 key={n.key}
                 href={n.href}
-                className="relative rounded-10 px-3 py-2 text-[13.5px] text-[#64748b] transition-colors hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316]/60 focus-visible:outline-none"
+                className={`relative rounded-10 px-3 py-2 text-[13.5px] transition-colors hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316]/60 focus-visible:outline-none ${onDark ? "text-[#cbd5e1]" : "text-[#64748b]"}`}
               >
                 {t.nav[n.key]}
               </Link>
@@ -92,7 +106,7 @@ export function Header({ lang }: { lang: Lang }) {
             <Link
               href={other === "es" ? "/" : `/${other}`}
               hrefLang={other}
-              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0] font-mono text-[11.5px] font-bold text-[#64748b] transition-all hover:border-[#f97316]/60 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none"
+              className={`flex size-9 items-center justify-center rounded-10 border font-mono text-[11.5px] font-bold transition-all hover:border-[#f97316]/60 hover:text-[#f97316] focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none ${onDark ? "border-white/25 text-[#cbd5e1]" : "border-[#e2e8f0] text-[#64748b]"}`}
               aria-label={t.nav.langLabel}
               title={t.nav.langLabel}
             >
@@ -105,7 +119,7 @@ export function Header({ lang }: { lang: Lang }) {
               onClick={() => setOpen((o) => !o)}
               aria-label={open ? t.nav.close : t.nav.menu}
               aria-expanded={open}
-              className="flex size-9 items-center justify-center rounded-10 border border-[#e2e8f0] text-[#0f172a] transition-colors hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none lg:hidden"
+              className={`flex size-9 items-center justify-center rounded-10 border transition-colors hover:border-[#f97316]/50 focus-visible:ring-2 focus-visible:ring-[#f97316] focus-visible:outline-none lg:hidden ${onDark ? "border-white/25 text-white" : "border-[#e2e8f0] text-[#0f172a]"}`}
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
                 {open ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M4 7h16M4 12h16M4 17h16" />}

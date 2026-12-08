@@ -59,7 +59,7 @@ export function Footer({ lang }: { lang: Lang }) {
               <Link href={lang === "es" ? "/" : `/${lang}`} className="flex items-center gap-2.5" aria-label={SITE.name}>
                 <span className="flex size-12 items-center justify-center rounded-[12px]">
                   <Image
-                    src="/images/logo-nsat.png"
+                    src="/images/logo-nsat-dark.png"
                     alt="NSAT Computers"
                     width={42}
                     height={42}
@@ -198,7 +198,7 @@ export function Footer({ lang }: { lang: Lang }) {
       <a
         href="#contacto"
         aria-label="Agendar cita por WhatsApp"
-        className="fixed right-5 bottom-5 z-40 flex items-center gap-2 rounded-full bg-[#f97316] px-4 py-3 text-sm font-semibold text-[#ffffff] shadow-[0_10px_28px_rgba(249,115,22,0.42)] transition-all hover:-translate-y-1 hover:bg-[#ea580c]"
+        className="fixed right-24 bottom-5 z-40 flex items-center gap-2 rounded-full bg-[#f97316] px-4 py-3 text-sm font-semibold text-[#ffffff] shadow-[0_10px_28px_rgba(249,115,22,0.42)] transition-all hover:-translate-y-1 hover:bg-[#ea580c]"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="size-4">
           <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 20l1-4.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z" />

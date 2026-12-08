@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
@@ -56,7 +56,7 @@ export default async function PromoPage({ params }: { params: Params }) {
           style={{ background: "radial-gradient(60% 100% at 50% 0%, rgba(249,115,22,0.14), transparent 70%)" }}
         />
         <div className="relative mx-auto max-w-3xl px-5 sm:px-6">
-          <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#94a3b8]">
+          <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#64748b]">
             <Link href={homeHref} className="transition-colors hover:text-[#f97316]">~/nsat</Link>
             <span className="mx-2 text-[#cbd5e1]">/</span>
             <span className="text-[#f97316]">promo</span>
@@ -74,7 +74,7 @@ export default async function PromoPage({ params }: { params: Params }) {
                 href={wa}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[#f97316] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#ea580c] focus-visible:ring-2 focus-visible:ring-[#f97316]/50 focus-visible:outline-none"
+                className="inline-flex items-center gap-2 rounded-full bg-[#6366f1] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4f46e5] focus-visible:ring-2 focus-visible:ring-[#6366f1]/50 focus-visible:outline-none"
               >
                 {c.disabledCta} <span aria-hidden>→</span>
               </a>
@@ -85,7 +85,7 @@ export default async function PromoPage({ params }: { params: Params }) {
                 {l === "es" ? "Ir al inicio" : "Go to home"}
               </Link>
             </div>
-            <p className="mt-8 font-mono text-xs text-[#94a3b8]">
+            <p className="mt-8 font-mono text-xs text-[#64748b]">
               {SITE.phone} · {SITE.email}
             </p>
           </Reveal>
@@ -104,7 +104,7 @@ export default async function PromoPage({ params }: { params: Params }) {
       />
 
       <div className="relative mx-auto max-w-6xl px-5 sm:px-6">
-        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#94a3b8]">
+        <nav aria-label="breadcrumb" className="font-mono text-[11.5px] text-[#64748b]">
           <Link href={homeHref} className="transition-colors hover:text-[#f97316]">~/nsat</Link>
           <span className="mx-2 text-[#cbd5e1]">/</span>
           <span className="text-[#f97316]">promo</span>
@@ -122,9 +122,9 @@ export default async function PromoPage({ params }: { params: Params }) {
 
             <div className="mt-8 flex flex-wrap items-end gap-4 rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6">
               <div>
-                <p className="font-mono text-xs tracking-widest text-[#94a3b8] uppercase">{l === "es" ? "Landing Express" : "Landing Express"}</p>
+                <p className="font-mono text-xs tracking-widest text-[#64748b] uppercase">{l === "es" ? "Landing Express" : "Landing Express"}</p>
                 <div className="mt-1 flex items-baseline gap-3">
-                  <span className="font-mono text-lg text-[#94a3b8] line-through">{promoConfig.prices.landingPromoOld}</span>
+                  <span className="font-mono text-lg text-[#64748b] line-through">{promoConfig.prices.landingPromoOld}</span>
                   <span className="text-5xl font-bold tracking-tight text-[#f97316] sm:text-6xl">{promoConfig.prices.landingPromo}</span>
                   <span className="text-sm text-[#64748b]">USD</span>
                 </div>
@@ -139,19 +139,19 @@ export default async function PromoPage({ params }: { params: Params }) {
                   href={wa}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#f97316] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#ea580c] glow-orange focus-visible:ring-2 focus-visible:ring-[#f97316]/50 focus-visible:outline-none"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#6366f1] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4f46e5] glow-blue focus-visible:ring-2 focus-visible:ring-[#6366f1]/50 focus-visible:outline-none"
                 >
                   {c.cta} <span aria-hidden>→</span>
                 </a>
               </div>
             </div>
-            <p className="mt-3 font-mono text-xs text-[#94a3b8]">{c.ctaHint}</p>
+            <p className="mt-3 font-mono text-xs text-[#64748b]">{c.ctaHint}</p>
 
             <Stagger className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {c.highlights.map((h) => (
                 <Item key={h.label} className="rounded-xl border border-[#e2e8f0] bg-white p-4 text-center">
                   <p className="text-xl font-bold text-[#f97316] sm:text-2xl">{h.value}</p>
-                  <p className="mt-1 font-mono text-[11px] tracking-wide text-[#94a3b8] uppercase">{h.label}</p>
+                  <p className="mt-1 font-mono text-[11px] tracking-wide text-[#64748b] uppercase">{h.label}</p>
                 </Item>
               ))}
             </Stagger>
@@ -186,12 +186,12 @@ export default async function PromoPage({ params }: { params: Params }) {
             </Reveal>
             <Reveal delay={0.1}>
               <div className="rounded-2xl border border-[#e2e8f0] bg-white p-5">
-                <p className="font-mono text-xs leading-relaxed text-[#94a3b8]">{c.priceNote}</p>
+                <p className="font-mono text-xs leading-relaxed text-[#64748b]">{c.priceNote}</p>
                 <div className="mt-4 flex flex-wrap gap-3 font-mono text-sm">
                   <a href={wa} target="_blank" rel="noopener noreferrer" className="text-green-600 transition-colors hover:text-green-700">
                     WhatsApp {promoConfig.whatsappDisplay}
                   </a>
-                  <span className="text-[#94a3b8]">·</span>
+                  <span className="text-[#64748b]">·</span>
                   <a href={`mailto:${promoConfig.email}`} className="text-[#0f172a] transition-colors hover:text-[#f97316]">
                     {promoConfig.email}
                   </a>
